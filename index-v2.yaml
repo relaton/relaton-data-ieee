@@ -3801,41 +3801,35 @@
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
     type: P
-    year: '2011'
-    month: '09'
-    month_glued: true
+    draft: D1.05.02, Sept 2011
     parts:
     - '10103'
-    separator: "."
+    separator: "-"
     project_marker: true
     stage: P
-  :file: data/ieee-p11073-10103-d1-05-02-2011-09.yaml
+  :file: data/ieee-p11073-10103-d1-05-02-sept-2011.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
     type: P
-    year: '2012'
-    month: '03'
-    month_glued: true
+    draft: D1.05.04, Mar 2012
     parts:
     - '10103'
-    separator: "."
+    separator: "-"
     project_marker: true
     stage: P
-  :file: data/ieee-p11073-10103-d1-05-04-2012-03.yaml
+  :file: data/ieee-p11073-10103-d1-05-04-mar-2012.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
     type: P
-    year: '2018'
-    month: '10'
-    month_glued: true
+    draft: D2.1.10 Oct 2018
     parts:
     - '10201'
-    separator: "."
+    separator: "-"
     project_marker: true
     stage: P
-  :file: data/ieee-p11073-10201-d2-1-10-2018-10.yaml
+  :file: data/ieee-p11073-10201-d2-1-10-oct-2018.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
@@ -4416,6 +4410,17 @@
     project_marker: true
     stage: D4
   :file: data/ieee-p11073-10415-d5-nov-2018.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '11073'
+    type: P
+    draft: D6, Feb 2019
+    parts:
+    - '10415'
+    separator: "-"
+    project_marker: true
+    stage: D4
+  :file: data/ieee-p11073-10415-d6-feb-2019.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
@@ -19644,12 +19649,10 @@
     _type: pubid:ieee:project-draft-identifier
     number: '1547'
     type: P
-    year: '2017'
-    month: '05'
-    month_glued: true
+    draft: D6.7.2, May 2017
     project_marker: true
     stage: P
-  :file: data/ieee-p1547-d6-7-2-2017-05.yaml
+  :file: data/ieee-p1547-d6-7-2-may-2017.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1547'
@@ -21159,6 +21162,22 @@
     stage: D7
   :file: data/ieee-unapproved-p1590-d7-jan-2009.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2025'
+    month: '05'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1591'
+      type: P
+      draft: D1
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D1
+  :file: data/ieee-p1591-1-d1-cor-1-2025-05.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1591'
     type: P
@@ -22643,6 +22662,22 @@
     stage: D2
   :file: data/ieee-p1609-3-d3-may-2026.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '2'
+    year: '2014'
+    month: '05'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      draft: D4
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: D4
+  :file: data/ieee-p1609-3-d4-cor-2-2014-05.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1609'
     type: P
@@ -22786,6 +22821,38 @@
     stage: P
   :file: data/ieee-p1609-3v4-d13-sept-2020.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    month: '06'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      draft: D2
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  :file: data/ieee-p1609-4-d2-cor-1-2014-06.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2019'
+    month: '04'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      draft: D3
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D2
+  :file: data/ieee-p1609-4-d3-cor-1-2019-04.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1609'
     type: P
@@ -22796,6 +22863,22 @@
     project_marker: true
     stage: D2
   :file: data/ieee-p1609-4-d3-sept-2015.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2014'
+    month: '08'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1609'
+      type: P
+      draft: D4
+      parts:
+      - '4'
+      separator: "."
+      project_marker: true
+      stage: D4
+  :file: data/ieee-p1609-4-d4-cor-1-2014-08.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1609'
@@ -29215,6 +29298,22 @@
 - :id:
     _type: pubid:ieee:corrigendum
     number: '1'
+    year: '2024'
+    month: '12'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      draft: D8
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D7
+  :file: data/ieee-p1722-1-d8-cor-1-2024-12.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
     year: '2018'
     base:
       _type: pubid:ieee:project-draft-identifier
@@ -29227,6 +29326,22 @@
       project_marker: true
       stage: D7
   :file: data/ieee-p1722-1-d9-cor-1-2018.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2025'
+    month: '04'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '1722'
+      type: P
+      draft: D9
+      parts:
+      - '1'
+      separator: "."
+      project_marker: true
+      stage: D7
+  :file: data/ieee-p1722-1-d9-cor-1-2025-04.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1722'
@@ -29968,18 +30083,13 @@
     stage: Std
   :file: data/ieee-std-1770-2021.yaml
 - :id:
-    _type: pubid:ieee:standard
-    number: '1775'
-    prefix: P
-    stage: Std
-  :file: data/ieee-draft-p1775-d1-9-7-2009.yaml
-- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1775'
     type: P
+    draft: D2.0.0 Jun 2010
     project_marker: true
     stage: P
-  :file: data/ieee-p1775-d2-0-0-2010.yaml
+  :file: data/ieee-p1775-d2-0-0-jun-2010.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '1775'
@@ -29990,9 +30100,18 @@
     _type: pubid:ieee:standard
     number: '1775'
     draft_status: Unapproved
+    draft: D1.9.7, Mar 2009
     prefix: P
     stage: Std
-  :file: data/ieee-unapproved-p1775-d1-9-8-2009.yaml
+  :file: data/ieee-unapproved-p1775-d1-9-7-mar-2009.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '1775'
+    draft_status: Unapproved
+    draft: D1.9.8, Dec 2009
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p1775-d1-9-8-dec-2009.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '1776'
@@ -33368,12 +33487,10 @@
     _type: pubid:ieee:project-draft-identifier
     number: '1873'
     type: P
-    year: '2015'
-    month: '01'
-    month_glued: true
+    draft: D1.0.1, Jan 2015
     project_marker: true
     stage: P
-  :file: data/ieee-p1873-d1-0-1-2015-01.yaml
+  :file: data/ieee-p1873-d1-0-1-jan-2015.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '1873'
@@ -34416,6 +34533,16 @@
     stage: Std
   :file: data/ieee-draft-p1901-1-1-d0-7-sept-2019.yaml
 - :id:
+    _type: pubid:ieee:standard
+    number: '1901'
+    draft: D0.11.00, Aug 2013
+    prefix: P
+    parts:
+    - '2'
+    separator: "."
+    stage: Std
+  :file: data/ieee-draft-p1901-2-d0-11-00-aug-2013.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
@@ -34475,60 +34602,57 @@
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
-    draft: D0.08.00
+    draft: D0.07.01, 2013
     parts:
     - '2'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p1901-2-d0-08-00.yaml
+  :file: data/ieee-p1901-2-d0-07-01-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
-    year: '2013'
-    month: '06'
-    month_glued: true
+    draft: D0.08.00, May 2013
     parts:
     - '2'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p1901-2-d0-09-00-2013-06.yaml
+  :file: data/ieee-p1901-2-d0-08-00-may-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
-    year: '2013'
-    month: '08'
-    month_glued: true
+    draft: D0.09.00, Jun 2013
     parts:
     - '2'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p1901-2-d0-10-00-2013-08.yaml
+  :file: data/ieee-p1901-2-d0-09-00-jun-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
+    draft: D0.10.00, Aug 2013
     parts:
     - '2'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p1901-2-d0-11-00-2013.yaml
+  :file: data/ieee-p1901-2-d0-10-00-aug-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
     type: P
-    draft: D0.11.00
+    draft: D0.11.00, Aug 2013
     parts:
     - '2'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p1901-2-d0-11-00.yaml
+  :file: data/ieee-p1901-2-d0-11-00-aug-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1901'
@@ -36866,6 +36990,14 @@
 - :id:
     _type: pubid:ieee:nesc-handbook
     number: '2'
+    edition: Premier Edition
+    year: '2018'
+    variant: Handbook
+    prefix: C
+  :file: data/ieee-std-2018-nesc-handbook-premier-edition.yaml
+- :id:
+    _type: pubid:ieee:nesc-handbook
+    number: '2'
     year: '2023'
     variant: Handbook
     prefix: C
@@ -37201,12 +37333,10 @@
     _type: pubid:ieee:project-draft-identifier
     number: '2023'
     type: P
-    year: '2025'
-    month: '05'
-    month_glued: true
+    draft: D5.04.1, May 2025
     project_marker: true
     stage: P
-  :file: data/ieee-p2023-d5-04-1-2025-05.yaml
+  :file: data/ieee-p2023-d5-04-1-may-2025.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '2023'
@@ -39813,22 +39943,18 @@
     _type: pubid:ieee:project-draft-identifier
     number: '2413'
     type: P
-    year: '2018'
-    month: '12'
-    month_glued: true
+    draft: D0.4.5, Dec 2018
     project_marker: true
     stage: P
-  :file: data/ieee-p2413-d0-4-5-2018-12.yaml
+  :file: data/ieee-p2413-d0-4-5-dec-2018.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '2413'
     type: P
-    year: '2019'
-    month: '03'
-    month_glued: true
+    draft: D0.4.6, Mar 2019
     project_marker: true
     stage: P
-  :file: data/ieee-p2413-d0-4-6-2019-03.yaml
+  :file: data/ieee-p2413-d0-4-6-mar-2019.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '2413'
@@ -46351,12 +46477,18 @@
     _type: pubid:ieee:project-draft-identifier
     number: '2874'
     type: P
-    year: '2025'
-    month: '03'
-    month_glued: true
+    draft: D3.2.2, Mar 2025
     project_marker: true
     stage: P
-  :file: data/ieee-p2874-d3-3-1-2025-03.yaml
+  :file: data/ieee-p2874-d3-2-2-mar-2025.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '2874'
+    type: P
+    draft: D3.3.1, Mar 2025
+    project_marker: true
+    stage: P
+  :file: data/ieee-p2874-d3-3-1-mar-2025.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '2879'
@@ -49603,15 +49735,13 @@
     _type: pubid:ieee:project-draft-identifier
     number: '3004'
     type: P
-    year: '2024'
-    month: '09'
-    month_glued: true
+    draft: D6.2.1, Sept 2024
     parts:
     - '5'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p3004-5-d6-2-1-2024-09.yaml
+  :file: data/ieee-p3004-5-d6-2-1-sept-2024.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '3004'
@@ -62312,12 +62442,10 @@
     _type: pubid:ieee:project-draft-identifier
     number: '3810'
     type: P
-    year: '2023'
-    month: '04'
-    month_glued: true
+    draft: D2.1.2, Apr 2023
     project_marker: true
     stage: P
-  :file: data/ieee-p3810-d2-1-2-2023-04.yaml
+  :file: data/ieee-p3810-d2-1-2-apr-2023.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '3810'
@@ -76080,6 +76208,18 @@
     publisher: IEC
     copublisher:
     - IEEE
+    draft: D3.1, Nov 2020
+    parts:
+    - '1'
+    separator: "-"
+    project_marker: true
+  :file: data/iec-ieee-draft-p61886-1-d3-1-nov-2020.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '61886'
+    publisher: IEC
+    copublisher:
+    - IEEE
     draft: D4, Oct 2023
     parts:
     - '2'
@@ -80729,6 +80869,17 @@
     _type: pubid:ieee:standard
     number: '63'
     year: '2011'
+    redline: true
+    prefix: C
+    parts:
+    - '19'
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-c63-19-2011-redline.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '63'
+    year: '2011'
     prefix: C
     parts:
     - '19'
@@ -83453,9 +83604,10 @@
 - :id:
     _type: pubid:ieee:standard
     number: '754'
+    draft: D1.2.6 Nov 2006
     prefix: P
     stage: Std
-  :file: data/ieee-draft-p754-d1-2-6-2006.yaml
+  :file: data/ieee-draft-p754-d1-2-6-nov-2006.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '754'
@@ -83510,9 +83662,42 @@
     _type: pubid:ieee:standard
     number: '754'
     draft_status: Unapproved
+    draft: D1.4.0, Apr 2007
     prefix: P
     stage: Std
-  :file: data/ieee-unapproved-p754-d1-8-0-2008.yaml
+  :file: data/ieee-unapproved-p754-d1-4-0-apr-2007.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '754'
+    draft_status: Unapproved
+    draft: D1.5.0, Oct 2007
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p754-d1-5-0-oct-2007.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '754'
+    draft_status: Unapproved
+    draft: D1.6.0, Jan 2008
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p754-d1-6-0-jan-2008.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '754'
+    draft_status: Unapproved
+    draft: D1.7.0, Mar 2008
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p754-d1-7-0-mar-2008.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '754'
+    draft_status: Unapproved
+    draft: D1.8.0, Apr 2008
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p754-d1-8-0-apr-2008.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '754'
@@ -90717,6 +90902,22 @@
       stage: P
   :file: data/ieee-p802-1as-d3-1-cor-1-2013.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2021'
+    month: '09'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D4.0
+      parts:
+      - 1AS
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1as-d4-0-cor-1-2021-09.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
@@ -91093,6 +91294,22 @@
     stage: P
   :file: data/ieee-p802-1axdz-d2-1-may-2025.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2015'
+    month: '11'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D0.0
+      parts:
+      - 1BA
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1ba-d0-0-cor-1-2015-11.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
@@ -91197,6 +91414,38 @@
     project_marker: true
     stage: P
   :file: data/ieee-p802-1br-d3-3-feb-2012.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2025'
+    month: '07'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.0
+      parts:
+      - 1CB
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1cb-d2-0-cor-1-2025-07.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2025'
+    month: '11'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.1
+      parts:
+      - 1CB
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1cb-d2-1-cor-1-2025-11.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -91376,6 +91625,22 @@
       project_marker: true
       stage: P
   :file: data/ieee-p802-1cs-d2-0-cor-1.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2023'
+    month: '12'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.1
+      parts:
+      - 1CS
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1cs-d2-1-cor-1-2023-12.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -91724,6 +91989,19 @@
     project_marker: true
     stage: P
   :file: data/ieee-p802-1q-rev-d2-1-2018-01.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '802'
+    type: P
+    draft: D2.2-2014-07
+    rev_sep: "-"
+    rev_bare: true
+    parts:
+    - 1Q
+    separator: "."
+    project_marker: true
+    stage: P
+  :file: data/ieee-p802-1q-rev-d2-2-2014-07.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -92543,6 +92821,38 @@
     stage: P
   :file: data/ieee-p802-1x-d1-5-sept-2019.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2026'
+    month: '03'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.0
+      parts:
+      - 1X
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1x-d2-0-cor-1-2026-03.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2026'
+    month: '06'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D2.1
+      parts:
+      - 1X
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-1x-d2-1-cor-1-2026-06.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
@@ -92656,6 +92966,22 @@
     project_marker: true
     stage: P
   :file: data/ieee-p802-21-1-1-d05-sept-2016.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2017'
+    month: '07'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D02
+      parts:
+      - '21'
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-21-d02-cor-1-2017-07.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -92920,41 +93246,35 @@
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    year: '2019'
-    month: '05'
-    month_glued: true
+    draft: D6.0.0, May 2019
     parts:
     - '22'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p802-22-d6-0-0-2019-05.yaml
+  :file: data/ieee-p802-22-d6-0-0-may-2019.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    year: '2019'
-    month: '06'
-    month_glued: true
+    draft: D7.0.0, Jun 2019
     parts:
     - '22'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p802-22-d7-0-0-2019-06.yaml
+  :file: data/ieee-p802-22-d7-0-0-jun-2019.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    year: '2019'
-    month: '07'
-    month_glued: true
+    draft: D8.0.0, Jul 2019
     parts:
     - '22'
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p802-22-d8-0-0-2019-07.yaml
+  :file: data/ieee-p802-22-d8-0-0-jul-2019.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -93261,6 +93581,22 @@
       stage: P
   :file: data/ieee-p802-3-2022-d3-1-2026-07-cor-2-2026.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2024'
+    month: '05'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D3.0
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-3-d3-0-cor-1-2024-05.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
@@ -93326,6 +93662,22 @@
     project_marker: true
     stage: P
   :file: data/ieee-p802-3-d3-1-aug-2017.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2024'
+    month: '07'
+    base:
+      _type: pubid:ieee:project-draft-identifier
+      number: '802'
+      type: P
+      draft: D3.1
+      parts:
+      - '3'
+      separator: "."
+      project_marker: true
+      stage: P
+  :file: data/ieee-p802-3-d3-1-cor-1-2024-07.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -93618,15 +93970,14 @@
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    year: '2014'
-    month: '11'
-    month_glued: true
+    draft: D3.23.3, Nov 2014
+    parenthetical_content: Amendment of IEEE Std 802.3-2012
     parts:
     - 3bm
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p802-3bm-d3-23-3-2014-11.yaml
+  :file: data/ieee-p802-3bm-d3-23-3-nov-2014-amendment-of-ieee-std-802-3-2012.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -93821,13 +94172,13 @@
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    draft: D3.23.3
+    draft: D3.23.3, Jul 2017
     parts:
     - 3bs
     separator: "."
     project_marker: true
     stage: P
-  :file: data/ieee-p802-3bs-d3-23-3.yaml
+  :file: data/ieee-p802-3bs-d3-23-3-jul-2017.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -94031,17 +94382,6 @@
     _type: pubid:ieee:project-draft-identifier
     number: '802'
     type: P
-    parenthetical_content: Amendment of IEEE Std 802.3-201x
-    parts:
-    - 3bw
-    separator: "."
-    project_marker: true
-    stage: P
-  :file: data/ieee-p802-3bw-amendment-of-ieee-std-802-3-201x.yaml
-- :id:
-    _type: pubid:ieee:project-draft-identifier
-    number: '802'
-    type: P
     draft: D3.0, Apr 2015
     parenthetical_content: Amendment of IEEE Std 802.3-201x
     parts:
@@ -94062,6 +94402,18 @@
     project_marker: true
     stage: P
   :file: data/ieee-p802-3bw-d3-1-jun-2015-amendment-of-ieee-std-802-3-201x.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '802'
+    type: P
+    draft: D3.2.1, Jul 2015
+    parenthetical_content: Amendment of IEEE Std 802.3-201x
+    parts:
+    - 3bw
+    separator: "."
+    project_marker: true
+    stage: P
+  :file: data/ieee-p802-3bw-d3-2-1-jul-2015-amendment-of-ieee-std-802-3-201x.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '802'
@@ -98956,6 +99308,15 @@
 - :id:
     _type: pubid:ieee:standard
     number: '802'
+    year: '2022'
+    parts:
+    - 3de
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-802-3de-2022.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
     year: '2024'
     parts:
     - 3df
@@ -102857,6 +103218,32 @@
     original_format: short
   :file: data/aiee-no-88-1962.yaml
 - :id:
+    _type: pubid:ieee:amendment
+    number: '1'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      parts:
+      - 1AE
+      separator: "-"
+      stage: Std
+  :file: data/ieee-std-8802-1ae-2013-amd-1-2015.yaml
+- :id:
+    _type: pubid:ieee:amendment
+    number: '2'
+    year: '2015'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      parts:
+      - 1AE
+      separator: "-"
+      stage: Std
+  :file: data/ieee-std-8802-1ae-2013-amd-2-2015.yaml
+- :id:
     _type: pubid:ieee:standard
     number: '8802'
     year: '2021'
@@ -102865,6 +103252,18 @@
     separator: "."
     stage: Std
   :file: data/ieee-std-8802-1ba-2021.yaml
+- :id:
+    _type: pubid:ieee:amendment
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2013'
+      parts:
+      - 1X
+      separator: "-"
+      stage: Std
+  :file: data/ieee-std-8802-1x-2013-amd-1.yaml
 - :id:
     _type: pubid:ieee:amendment
     number: '3'
@@ -102886,6 +103285,19 @@
     separator: "."
     stage: Std
   :file: data/ieee-std-8802-2-1994.yaml
+- :id:
+    _type: pubid:ieee:amendment
+    number: '10'
+    year: '2021'
+    base:
+      _type: pubid:ieee:standard
+      number: '8802'
+      year: '2021'
+      parts:
+      - '3'
+      separator: "-"
+      stage: Std
+  :file: data/ieee-std-8802-3-2021-amd-10-2021.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '8802'
@@ -106868,6 +107280,21 @@
     stage: D4
   :file: data/ieee-pc135-64-d5-jan-2012.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2018'
+    month: '12'
+    base:
+      _type: pubid:ieee:standard
+      number: C135
+      draft: D1
+      prefix: P
+      parts:
+      - '80'
+      separator: "."
+      stage: D1
+  :file: data/ieee-pc135-80-d1-cor-1-2018-12.yaml
+- :id:
     _type: pubid:ieee:standard
     number: C135
     draft: D1, Jul 2023
@@ -107465,6 +107892,17 @@
     separator: "."
     stage: Std
   :file: data/ieee-draft-pc37-10-1-d5b-oct-2018.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: C37
+    draft: D5BA, Oct 2018
+    prefix: P
+    parts:
+    - '10'
+    - '1'
+    separator: "."
+    stage: Std
+  :file: data/ieee-draft-pc37-10-1-d5ba-oct-2018.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C37
@@ -109294,15 +109732,13 @@
 - :id:
     _type: pubid:ieee:standard
     number: C37
-    year: '2021'
-    month: '03'
-    month_glued: true
+    draft: D4.2.1, Mar 2021
     prefix: P
     parts:
     - '233'
     separator: "."
     stage: Std
-  :file: data/ieee-draft-pc37-233-d4-2-1-2021-03.yaml
+  :file: data/ieee-draft-pc37-233-d4-2-1-mar-2021.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C37
@@ -110467,6 +110903,21 @@
     separator: "."
     stage: Std
   :file: data/ieee-draft-pc37-91-d7-05.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2026'
+    month: '01'
+    base:
+      _type: pubid:ieee:standard
+      number: C37
+      draft: D1.0
+      prefix: P
+      parts:
+      - '92'
+      separator: "."
+      stage: Std
+  :file: data/ieee-draft-pc37-92-d1-0-cor-1-2026-01.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C37
@@ -114066,15 +114517,13 @@
 - :id:
     _type: pubid:ieee:standard
     number: C57
-    year: '2022'
-    month: '09'
-    month_glued: true
+    draft: D3.3.1, Sept 2022
     prefix: P
     parts:
     - '100'
     separator: "."
     stage: Std
-  :file: data/ieee-draft-pc57-100-d3-3-1-2022-09.yaml
+  :file: data/ieee-draft-pc57-100-d3-3-1-sept-2022.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C57
@@ -116595,6 +117044,21 @@
       separator: "."
       stage: D1
   :file: data/ieee-pc57-105-d1-cor-1-2022.yaml
+- :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    year: '2023'
+    month: '06'
+    base:
+      _type: pubid:ieee:standard
+      number: C57
+      draft: D3
+      prefix: P
+      parts:
+      - '105'
+      separator: "."
+      stage: D2
+  :file: data/ieee-pc57-105-d3-cor-1-2023-06.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C57
