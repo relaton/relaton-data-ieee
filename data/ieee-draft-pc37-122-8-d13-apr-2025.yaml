@@ -26,7 +26,7 @@ date:
 - type: published
   at: '2025-04-09'
 - type: issued
-  at: '2025'
+  at: '2026-06-04'
 contributor:
 - role:
   - type: publisher
@@ -71,7 +71,7 @@ abstract:
   script: Latn
   content: The aid in procurement and development of specifications, design, fabrication,
     testing, installation, commissioning, operation, maintenance, storage, and transportation
-    of a high voltage mobile gas-insulated substation (GIS) is covered in this guide.
+    of a high-voltage mobile gas-insulated substation (GIS) is covered in this guide.
 status:
   stage:
     content: draft
@@ -124,6 +124,10 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: IEEE C37.122.8
+- vocab:
+  - language: en
+    script: Latn
     content: mobile GIS
 - vocab:
   - language: en
@@ -137,15 +141,14 @@ keyword:
   - language: en
     script: Latn
     content: temporary application
-- vocab:
-  - language: en
-    script: Latn
-    content: IEEE C37.122.8
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: '27.100'
+    text: Power stations in general
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

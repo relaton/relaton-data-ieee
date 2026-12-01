@@ -26,7 +26,7 @@ date:
 - type: published
   at: '2025-11-10'
 - type: issued
-  at: '2025'
+  at: '2026-03-26'
 contributor:
 - role:
   - type: publisher
@@ -69,11 +69,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard defines reference architecture, functional and interface
-    requirements of the algorithm and model repository for digital retina system (DRS).
-    It specifies algorithm encapsulation and description requirements. It can be applied
-    to the design and development of the algorithm and model repository, as well as
-    the unified encapsulation, management, and execution of algorithms and models.
+  content: Reference architecture, functional requirements, and interface requirements
+    of the algorithm and model repository for digital retina system (DRS) are defined
+    in this standard. Algorithm encapsulation and description requirements are specified.
+    It can be applied to the design and development of the algorithm and model repository,
+    as well as the unified encapsulation, management, and execution of algorithms
+    and models.
 status:
   stage:
     content: draft
@@ -154,7 +155,7 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE 3161.5(TM)
+    content: IEEE 3161.5™
 - vocab:
   - language: en
     script: Latn
@@ -168,6 +169,13 @@ ext:
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  - code: 37.040.99
+    text: Other standards related to photography
+  - code: 37.060.99
+    text: Other standards related to cinematography
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

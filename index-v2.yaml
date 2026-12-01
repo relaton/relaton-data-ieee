@@ -7285,9 +7285,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '11073'
-      publisher: ISO
-      copublisher:
-      - IEEE
       year: '2004'
       parenthetical_content: E
       parts:
@@ -7703,9 +7700,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '11073'
-      publisher: ISO
-      copublisher:
-      - IEEE
       parts:
       - '20601'
       separator: "."
@@ -12793,9 +12787,6 @@
     first_identifier:
       _type: pubid:ieee:joint-development
       number: '13210'
-      publisher: ISO
-      copublisher:
-      - IEC
       year: '1994'
       parenthetical_content: E
       publishers:
@@ -28755,6 +28746,12 @@
     stage: Std
   :file: data/ieee-std-1707-2015.yaml
 - :id:
+    _type: pubid:ieee:standard
+    number: '1707'
+    year: '2026'
+    stage: Std
+  :file: data/ieee-std-1707-2026.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1708'
     type: P
@@ -37069,6 +37066,12 @@
     stage: Std
   :file: data/ieee-std-c2-2023.yaml
 - :id:
+    _type: pubid:ieee:nesc-preprint
+    number: '2'
+    year: '2028'
+    prefix: C
+  :file: data/ieee-std-c2-2028-preprint.yaml
+- :id:
     _type: pubid:ieee:aiee
     number: '20'
     type: 'No'
@@ -39082,6 +39085,17 @@
     - IEEE
     lead_party: ISO
   :file: data/iso-iec-ieee-21839-2019-e.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '21839'
+    year: '2026'
+    parenthetical_content: en
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+  :file: data/iso-iec-ieee-21839-2026-en.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '21839'
@@ -42500,6 +42514,17 @@
 - :id:
     _type: pubid:ieee:joint-development
     number: '26513'
+    year: '2026'
+    parenthetical_content: en
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+  :file: data/iso-iec-ieee-26513-2026-en.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '26513'
     year: '2016'
     month: March
     prefix: P
@@ -45799,6 +45824,12 @@
     stage: D1
   :file: data/ieee-p2846a-d1-jun-2025.yaml
 - :id:
+    _type: pubid:ieee:standard
+    number: 2846a
+    year: '2025'
+    stage: Std
+  :file: data/ieee-std-2846a-2025.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '2847'
     type: P
@@ -48313,6 +48344,12 @@
     project_marker: true
     stage: D2
   :file: data/ieee-p2943-d2-apr-2026.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '2943'
+    year: '2026'
+    stage: Std
+  :file: data/ieee-std-2943-2026.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '2945'
@@ -54469,6 +54506,14 @@
   :file: data/ieee-std-337-1972.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
+    number: '3371'
+    type: P
+    draft: D67, Nov 2026
+    project_marker: true
+    stage: P
+  :file: data/ieee-p3371-d67-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
     number: '3376'
     type: P
     draft: D4, Feb 2026
@@ -55635,6 +55680,17 @@
     year: '2026'
     stage: Std
   :file: data/ieee-std-3482-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '3483'
+    type: P
+    draft: D3, Oct 2026
+    parts:
+    - '1'
+    separator: "."
+    project_marker: true
+    stage: D2
+  :file: data/ieee-p3483-1-d3-oct-2026.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '3483'
@@ -69228,6 +69284,12 @@
     stage: Std
   :file: data/ieee-std-521-2019.yaml
 - :id:
+    _type: pubid:ieee:standard
+    number: '521'
+    year: '2026'
+    stage: Std
+  :file: data/ieee-std-521-2026.yaml
+- :id:
     _type: pubid:ieee:project-draft-identifier
     number: '522'
     type: P
@@ -76248,10 +76310,7 @@
     base:
       _type: pubid:ieee:joint-development
       number: '61886'
-      publisher: IEC
       type: P
-      copublisher:
-      - IEEE
       year: '2025'
       prefix: P
       parts:
@@ -84164,6 +84223,17 @@
     project_marker: true
     stage: P
   :file: data/ieee-p8000-1-d2-1-jul-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '8000'
+    type: P
+    draft: D2.2, Nov 2026
+    parts:
+    - '1'
+    separator: "."
+    project_marker: true
+    stage: P
+  :file: data/ieee-p8000-1-d2-2-nov-2026.yaml
 - :id:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'
@@ -101574,10 +101644,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       parts:
       - '11'
       separator: "."
@@ -103385,9 +103451,6 @@
     first_identifier:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
       year: '1996'
       parenthetical_content: E
       parts:
@@ -103434,10 +103497,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2012'
       parenthetical_content: E
       parts:
@@ -103456,10 +103515,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2012'
       parenthetical_content: E
       parts:
@@ -103478,10 +103533,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2012'
       parenthetical_content: E
       parts:
@@ -103513,10 +103564,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103535,10 +103582,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103557,10 +103600,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103579,10 +103618,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103601,10 +103636,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103649,10 +103680,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       parts:
       - '11'
       separator: "."
@@ -103772,10 +103799,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -103794,10 +103817,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -103829,10 +103848,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103851,10 +103866,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -103886,10 +103897,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2013'
       parenthetical_content: E
       parts:
@@ -103921,10 +103928,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2020'
       parts:
       - 1AE
@@ -103942,10 +103945,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2020'
       parenthetical_content: en
       parts:
@@ -104016,10 +104015,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -104038,10 +104033,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: en
       parts:
@@ -104073,10 +104064,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104108,10 +104095,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2019'
       parenthetical_content: E
       parts:
@@ -104130,10 +104113,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2019'
       parenthetical_content: E
       parts:
@@ -104165,10 +104144,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2019'
       parenthetical_content: E
       parts:
@@ -104200,10 +104175,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2022'
       parenthetical_content: en
       parts:
@@ -104235,10 +104206,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104257,10 +104224,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104279,10 +104242,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104301,10 +104260,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104323,10 +104278,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104345,10 +104296,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2016'
       parenthetical_content: E
       parts:
@@ -104367,10 +104314,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2020'
       parts:
       - 1Q
@@ -104388,10 +104331,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2020'
       parenthetical_content: E
       parts:
@@ -104423,10 +104362,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2024'
       parenthetical_content: en
       parts:
@@ -104445,10 +104380,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2024'
       parenthetical_content: en
       parts:
@@ -104467,10 +104398,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2024'
       parenthetical_content: en
       parts:
@@ -104489,10 +104416,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2024'
       parenthetical_content: en
       parts:
@@ -104524,10 +104447,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       parts:
       - 1Q
       separator: "."
@@ -104544,10 +104463,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2013'
       parenthetical_content: E
       parts:
@@ -104606,10 +104521,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2018'
       parenthetical_content: E
       parts:
@@ -104641,10 +104552,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2015'
       parenthetical_content: E
       parts:
@@ -104663,10 +104570,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2015'
       parenthetical_content: E
       parts:
@@ -104739,10 +104642,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104761,10 +104660,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104783,10 +104678,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104805,10 +104696,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104827,10 +104714,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104849,10 +104732,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104871,10 +104750,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104893,10 +104768,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104915,10 +104786,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104937,10 +104804,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104959,10 +104822,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2017'
       parenthetical_content: E
       parts:
@@ -104981,10 +104840,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parts:
       - '3'
@@ -105002,10 +104857,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parts:
       - '3'
@@ -105023,10 +104874,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parts:
       - '3'
@@ -105044,10 +104891,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105066,10 +104909,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105088,10 +104927,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105110,10 +104945,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105132,10 +104963,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105154,10 +104981,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105176,10 +104999,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105198,10 +105017,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105220,10 +105035,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2021'
       parenthetical_content: E
       parts:
@@ -105255,10 +105066,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       parts:
       - '3'
       separator: "."
@@ -105287,10 +105094,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2015'
       parenthetical_content: E
       parts:
@@ -105309,10 +105112,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2015'
       parenthetical_content: E
       parts:
@@ -105345,10 +105144,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '8802'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2015'
       parenthetical_content: en
       parts:
@@ -107091,10 +106886,6 @@
     base:
       _type: pubid:ieee:joint-development
       number: '9945'
-      publisher: ISO
-      copublisher:
-      - IEC
-      - IEEE
       year: '2009'
       parenthetical_content: E
       publishers:

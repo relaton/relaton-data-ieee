@@ -26,7 +26,7 @@ date:
 - type: published
   at: '2026-01-09'
 - type: issued
-  at: '2025'
+  at: '2026-06-04'
 contributor:
 - role:
   - type: publisher
@@ -70,12 +70,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard specifies the collaboration protocols for enabling machine
-    learning on the edge computing node with support from industrial clouds. This
-    standard provides implementation references of machine learning upon lower-powered
-    and cheaper embedded devices, a specific hardware-based method of accepting the
-    introduced machine learning models, and then the online optimization comparing
-    the models with incoming live data.
+  content: The collaboration protocols for enabling machine learning on the edge computing
+    node with support from industrial clouds are specified in this standard. Implementation
+    references of machine learning upon lower-powered and cheaper embedded devices,
+    a specific hardware-based method of accepting the introduced machine learning
+    models, and then the online optimization comparing the models with incoming live
+    data are provided.
 status:
   stage:
     content: draft
@@ -116,24 +116,27 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE 2805.3
+    content: edge-cloud collaboration
 - vocab:
   - language: en
     script: Latn
-    content: Edge Computing
+    content: edge computing
 - vocab:
   - language: en
     script: Latn
-    content: Machine Learning
+    content: IEEE 2805.3™
 - vocab:
   - language: en
     script: Latn
-    content: Edge-Cloud Collaboration
+    content: machine learning
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: 35.240.01
+    text: Application of information technology in general
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

@@ -27,7 +27,7 @@ date:
 - type: published
   at: '2026-04-28'
 - type: issued
-  at: '2026'
+  at: '2026-09-25'
 contributor:
 - role:
   - type: publisher
@@ -70,11 +70,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: A Secure Device Identifier (DevID) is cryptographically bound to a device
-    and supports authentication of the device’s identity. An Initial Device Identifier
-    (IDevID) provide by the supplier of a device can be supplemented by Local Device
-    Identifiers (LDevIDs) facilitating enrollment (provisioning of authentication
-    and authorization credentials) by local network administrators.
+  content: This amendment adds optional Module-Lattice-Based Digital Signature Algorithm
+    support for each of the ML-DSA-87, ML-DSA-65, and ML-DSA-44 parameter sets.
 status:
   stage:
     content: draft
@@ -144,6 +141,10 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: amendment
+- vocab:
+  - language: en
+    script: Latn
     content: authentication
 - vocab:
   - language: en
@@ -153,6 +154,14 @@ keyword:
   - language: en
     script: Latn
     content: certificate
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 802.1AR
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 802.1AReg
 - vocab:
   - language: en
     script: Latn

@@ -26,7 +26,7 @@ date:
 - type: published
   at: '2025-07-25'
 - type: issued
-  at: '2025'
+  at: '2026-06-04'
 contributor:
 - role:
   - type: publisher
@@ -70,16 +70,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This Recommended Practice provides governance activities 1 that an organization
-    that develops or uses artificial intelligence should follow to enable responsible,
-    ethical and accountable development or use of artificial intelligence within its
-    operations. The Recommended Practice provides a set of governance Principles that
-    the governing body of the organization should consider and prioritize. It also
-    provides a set of Processes that the governing body should consider to implement
-    the Principles. This Recommended Practice also provides a series of case studies
-    involving specific artificial intelligence applications that demonstrate how the
-    Processes in the document should be used to implement the Principles of this Recommended
-    Practice, including resolving tensions between Principles.
+  content: Governance activities that an organization that develops or uses artificial
+    intelligence should follow to enable responsible, ethical, and accountable development
+    or use of artificial intelligence within its operations are provided in this recommended
+    practice. A set of governance principles that the governance body of the organization
+    should consider and prioritize are provided. A set of processes that the governance
+    body should consider to implement the principles is also provided. A series of
+    case studies involving specific artificial intelligence applications that demonstrate
+    how the processes in the document should be used to implement the principles of
+    this recommended practice are also provided, including resolving tensions between
+    principles.
 status:
   stage:
     content: draft
@@ -140,43 +140,15 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: artificial intelligence
+    content: accountability
 - vocab:
   - language: en
     script: Latn
-    content: governance
+    content: artificial intelligence (AI)
 - vocab:
   - language: en
     script: Latn
-    content: principles
-- vocab:
-  - language: en
-    script: Latn
-    content: processes
-- vocab:
-  - language: en
-    script: Latn
-    content: human oversight
-- vocab:
-  - language: en
-    script: Latn
-    content: non-discrimination
-- vocab:
-  - language: en
-    script: Latn
-    content: privacy
-- vocab:
-  - language: en
-    script: Latn
-    content: social balance
-- vocab:
-  - language: en
-    script: Latn
-    content: stewardship and environmental sustainability
-- vocab:
-  - language: en
-    script: Latn
-    content: well-being
+    content: auditing
 - vocab:
   - language: en
     script: Latn
@@ -184,7 +156,63 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: controllability
+- vocab:
+  - language: en
+    script: Latn
     content: effectiveness
+- vocab:
+  - language: en
+    script: Latn
+    content: ethics oversight
+- vocab:
+  - language: en
+    script: Latn
+    content: explainability
+- vocab:
+  - language: en
+    script: Latn
+    content: governance
+- vocab:
+  - language: en
+    script: Latn
+    content: human oversight
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 2863™
+- vocab:
+  - language: en
+    script: Latn
+    content: incident response
+- vocab:
+  - language: en
+    script: Latn
+    content: intellectual property assessment
+- vocab:
+  - language: en
+    script: Latn
+    content: life cycle oversight
+- vocab:
+  - language: en
+    script: Latn
+    content: non-discrimination
+- vocab:
+  - language: en
+    script: Latn
+    content: principles
+- vocab:
+  - language: en
+    script: Latn
+    content: privacy
+- vocab:
+  - language: en
+    script: Latn
+    content: processes
+- vocab:
+  - language: en
+    script: Latn
+    content: red teaming
 - vocab:
   - language: en
     script: Latn
@@ -196,15 +224,15 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: accountability
+    content: social balance
 - vocab:
   - language: en
     script: Latn
-    content: controllability
+    content: stakeholder identification and engagement
 - vocab:
   - language: en
     script: Latn
-    content: explainability
+    content: stewardship and environmental sustainability
 - vocab:
   - language: en
     script: Latn
@@ -216,40 +244,21 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: life cycle oversight
-- vocab:
-  - language: en
-    script: Latn
-    content: auditing
-- vocab:
-  - language: en
-    script: Latn
-    content: ethics oversight
-- vocab:
-  - language: en
-    script: Latn
-    content: incident response
-- vocab:
-  - language: en
-    script: Latn
     content: value chain management
 - vocab:
   - language: en
     script: Latn
-    content: stakeholder identification and engagement
-- vocab:
-  - language: en
-    script: Latn
-    content: intellectual property assessment
-- vocab:
-  - language: en
-    script: Latn
-    content: red teaming.
+    content: well-being
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: 03.100.02
+    text: Governance and ethics
+  - code: 35.240.01
+    text: Application of information technology in general
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

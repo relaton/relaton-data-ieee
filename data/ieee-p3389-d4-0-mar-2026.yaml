@@ -26,7 +26,7 @@ date:
 - type: published
   at: '2026-03-11'
 - type: issued
-  at: '2026'
+  at: '2026-06-04'
 contributor:
 - role:
   - type: publisher
@@ -70,9 +70,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard specifies a framework and technical requirements for runtime
-    application self-protection (RASP) systems. The standard includes software, functional,
-    interface, and security requirements.
+  content: A framework and technical requirements for runtime application self-protection
+    (RASP) systems are specified in this standard. Software, functional, interface,
+    and security requirements are also included.
 status:
   stage:
     content: draft
@@ -113,11 +113,11 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: runtime application self-protection
+    content: application security
 - vocab:
   - language: en
     script: Latn
-    content: application security
+    content: IEEE 3389™
 - vocab:
   - language: en
     script: Latn
@@ -125,12 +125,21 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: culnerability detection
+    content: runtime application self-protection
+- vocab:
+  - language: en
+    script: Latn
+    content: vulnerability detection
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.01
+    text: Application of information technology in general
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

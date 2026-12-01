@@ -25,7 +25,7 @@ date:
 - type: published
   at: '2025-10-29'
 - type: issued
-  at: '2025'
+  at: '2026-03-26'
 contributor:
 - role:
   - type: publisher
@@ -68,11 +68,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard defines system framework, functional requirements for data
-    management and storage, and interface requirements of the storage system of digital
-    retina system (DRS). The standard provides specifications for the design and development
-    of related systems. It also supports the collaborative interaction among storage
-    services within storage system of DRS.
+  content: System frameworks, functional requirements for data management and storage,
+    and interface requirements of the storage system of a digital retina system (DRS)
+    are defined in this standard. Specifications for the design and development of
+    related systems are provided. The collaborative interaction among storage services
+    within the storage system of DRS is also supported.
 status:
   stage:
     content: draft
@@ -141,15 +141,15 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE 3161.6(TM)
+    content: feature stream
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3161.6™
 - vocab:
   - language: en
     script: Latn
     content: interface
-- vocab:
-  - language: en
-    script: Latn
-    content: feature stream
 - vocab:
   - language: en
     script: Latn
@@ -183,7 +183,14 @@ ext:
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  ics:
+  - code: 35.040.30
+    text: Coding of graphical and photographical information
+  - code: 37.040.99
+    text: Other standards related to photography
+  - code: 37.060.99
+    text: Other standards related to cinematography
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold
