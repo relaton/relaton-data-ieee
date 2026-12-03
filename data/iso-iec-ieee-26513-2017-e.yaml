@@ -86,9 +86,6 @@ abstract:
     use by all types of organizations, whether or not a dedicated documentation department
     is present. Readers are assumed to have experience with or general knowledge of
     reviewing and testing processes.
-status:
-  stage:
-    content: approved
 copyright:
 - from: '2017'
   owner:
@@ -113,6 +110,14 @@ copyright:
         script: Latn
         content: IEC
 relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 26513:2026 (en)
+    docidentifier:
+    - content: ISO/IEC/IEEE 26513:2026 (en)
+      type: IEEE
+      primary: true
 - type: updates
   description:
     language: en
@@ -178,7 +183,6 @@ ext:
   ics:
   - code: '35.080'
     text: Software
-  standard_status: Active
-  standard_modified: Approved
+  standard_status: Superseded
   pubstatus: Active
   holdstatus: Publish

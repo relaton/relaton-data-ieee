@@ -37707,6 +37707,17 @@
     _type: pubid:ieee:project-draft-identifier
     number: '2030'
     type: P
+    draft: D2.5, Nov 2026
+    parts:
+    - '14'
+    separator: "."
+    project_marker: true
+    stage: P
+  :file: data/ieee-p2030-14-d2-5-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '2030'
+    type: P
     draft: D10.0, Feb 2019
     parts:
     - '2'
@@ -41670,6 +41681,22 @@
     ieee_draft: D=DIS-202608
     stage: Std
   :file: data/iso-iec-ieee-p25000-70-d=dis-202608.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '25000'
+    type: P
+    prefix: P
+    parts:
+    - '70'
+    separator: "-"
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: IEEE
+    ieee_draft: D=DIS-202611
+    stage: Std
+  :file: data/iso-iec-ieee-p25000-70-d=dis-202611.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '25070'
@@ -62170,6 +62197,22 @@
     project_marker: true
     stage: P
   :file: data/ieee-p3702-d2-1-sept-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '3702'
+    type: P
+    draft: D2.2, Nov 2026
+    project_marker: true
+    stage: P
+  :file: data/ieee-p3702-d2-2-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '3705'
+    type: P
+    draft: D3.2, Nov 2026
+    project_marker: true
+    stage: P
+  :file: data/ieee-p3705-d3-2-nov-2026.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '3710'
@@ -110342,6 +110385,16 @@
 - :id:
     _type: pubid:ieee:standard
     number: C37
+    draft: D2b, Nov 2026
+    prefix: P
+    parts:
+    - '45'
+    separator: "."
+    stage: Std
+  :file: data/ieee-draft-pc37-45-d2b-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: C37
     draft: D10
     prefix: P
     parts:
@@ -111805,6 +111858,17 @@
     separator: "."
     stage: D4
   :file: data/ieee-pc37-122-10-d4-may-2026.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: C37
+    draft: D5, Nov 2026
+    prefix: P
+    parts:
+    - '122'
+    - '10'
+    separator: "."
+    stage: D4
+  :file: data/ieee-pc37-122-10-d5-nov-2026.yaml
 - :id:
     _type: pubid:ieee:standard
     number: C37
