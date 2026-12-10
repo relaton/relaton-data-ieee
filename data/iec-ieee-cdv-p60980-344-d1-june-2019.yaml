@@ -1,34 +1,32 @@
 ---
-id: ISOIECIEEEP291482011
+id: IECIEEECDVP60980344D1June2019
 schema_version: v1.5.6
 type: standard
 title:
-- content: ISO/IEC/IEEE Draft Standard for software and systems engineering -- Life
-    cycle processes -- Requirements engineering
+- content: IEEE Draft Standard - Nuclear Facilities - Equipment Important to Safety
+    - Seismic Qualification
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/5966382
+  content: https://ieeexplore.ieee.org/document/8765650
 docidentifier:
-- content: ISO/IEC/IEEE P29148-2011
+- content: IEC/IEEE CDV P60980.344/D1, June 2019
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE P29148™-2011
+- content: IEC/IEEE CDV P60980.344™/D1, June 2019
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-0-7381-6404-5
+- content: 978-1-5044-6003-3
   type: ISBN
-- content: 10.1109/IEEESTD.2011.5966382
-  type: DOI
-docnumber: ISO/IEC/IEEE P29148-2011
+docnumber: IEC/IEEE CDV P60980.344/D1, June 2019
 date:
 - type: created
-  at: '2011-07-27'
+  at: '2019-07-16'
 - type: published
-  at: '2011-07-27'
+  at: '2019-07-17'
 - type: issued
-  at: '2011-07-27'
+  at: '2019'
 contributor:
 - role:
   - type: publisher
@@ -60,8 +58,7 @@ contributor:
     - name:
       - language: en
         script: Latn
-        content: Software & Systems Engineering Standards Committee of the IEEE Computer
-          Society
+        content: Nuclear Power Engineering of the IEEE Power and Energy Society
       type: committee
     abbreviation:
       content: IEEE
@@ -69,18 +66,11 @@ language:
 - en
 script:
 - Latn
-abstract:
-- language: en
-  script: Latn
-  content: 'This International Standard provides: - normative processes and exemplary
-    guidance on implementing the requirements-related processes described in ISO/IEC
-    12207: 2008 and ISO/IEC 15288: 2008, and - normative specification of the contents
-    of the information items produced through the implementation of these processes.'
 status:
   stage:
     content: draft
 copyright:
-- from: '2011'
+- from: '2019'
   owner:
   - organization:
       uri:
@@ -92,51 +82,43 @@ copyright:
         content: Institute of Electrical and Electronics Engineers
       abbreviation:
         content: IEEE
+  - organization:
+      uri: []
+      name:
+      - language: en
+        script: Latn
+        content: IEC
 keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE standards
+    content: IEEE Standards
 - vocab:
   - language: en
     script: Latn
-    content: Systems engineering and theory
+    content: Nuclear power generation
 - vocab:
   - language: en
     script: Latn
-    content: Lifetime estimation
+    content: Safety
 - vocab:
   - language: en
     script: Latn
-    content: Product life cycle management
+    content: Power system reliability
 - vocab:
   - language: en
     script: Latn
-    content: IEC standards
-- vocab:
-  - language: en
-    script: Latn
-    content: ISO standards
-- vocab:
-  - language: en
-    script: Latn
-    content: ISO/IEC 12207
-- vocab:
-  - language: en
-    script: Latn
-    content: '15288'
-- vocab:
-  - language: en
-    script: Latn
-    content: '15289'
+    content: Seismic measurements
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
   ics:
-  - code: '35.080'
-    text: Software
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  - code: 91.120.25
+    text: Seismic and vibration protection
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

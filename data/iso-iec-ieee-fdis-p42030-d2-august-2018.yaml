@@ -1,32 +1,32 @@
 ---
-id: ISOIECIEEEFDISP26512October2016
+id: ISOIECIEEEFDISP42030D2August2018
 schema_version: v1.5.6
 type: standard
 title:
-- content: ISO/IEC/IEEE Draft International Standard - Systems and Software Engineering
-    -- Requirements for Acquirers and Suppliers of Information for Users
+- content: IEEE/ISO/IEC Draft Standard for Systems and Software Engineering - Architecture
+    Evaluation
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/7739983
+  content: https://ieeexplore.ieee.org/document/8472947
 docidentifier:
-- content: ISO/IEC/IEEE FDIS P26512, October 2016
+- content: ISO/IEC/IEEE FDIS P42030/D2, August 2018
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE FDIS P26512™, October 2016
+- content: ISO/IEC/IEEE FDIS P42030™/D2, August 2018
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-1-5044-3596-3
+- content: 978-1-5044-5187-1
   type: ISBN
-docnumber: ISO/IEC/IEEE FDIS P26512, October 2016
+docnumber: ISO/IEC/IEEE FDIS P42030/D2, August 2018
 date:
 - type: created
-  at: '2016-01-01'
+  at: '2018'
 - type: published
-  at: '2016-11-09'
+  at: '2018-09-26'
 - type: issued
-  at: '2017-09-28'
+  at: '2018'
 contributor:
 - role:
   - type: publisher
@@ -71,7 +71,7 @@ status:
   stage:
     content: draft
 copyright:
-- from: '2016'
+- from: '2018'
   owner:
   - organization:
       uri:
@@ -84,28 +84,17 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
+      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
+      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
-relation:
-- type: updates
-  description:
-    language: en
-    script: Latn
-    content: revises
-  bibitem:
-    formattedref:
-      content: ISO/IEC/IEEE 26512
-    docidentifier:
-    - content: ISO/IEC/IEEE 26512
-      type: IEEE
-      primary: true
 keyword:
 - vocab:
   - language: en
@@ -114,23 +103,24 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEC Standards
-- vocab:
-  - language: en
-    script: Latn
     content: ISO Standards
 - vocab:
   - language: en
     script: Latn
+    content: IEC Standards
+- vocab:
+  - language: en
+    script: Latn
     content: Software engineering
+- vocab:
+  - language: en
+    script: Latn
+    content: Software architecture
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  ics:
-  - code: '35.080'
-    text: Software
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

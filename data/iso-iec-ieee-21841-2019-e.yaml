@@ -83,9 +83,6 @@ abstract:
     of SoS provides an abbreviated nomenclature for thinking about SoS. Based on the
     taxonomies, different approaches to the engineering of systems of systems are
     possible, improving the efficiency and effectiveness of systems of systems engineering.
-status:
-  stage:
-    content: approved
 copyright:
 - from: '2019'
   owner:
@@ -100,17 +97,24 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
+relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 21841:2026 (en)
+    docidentifier:
+    - content: ISO/IEC/IEEE 21841:2026 (en)
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
@@ -192,7 +196,6 @@ ext:
   ics:
   - code: '35.080'
     text: Software
-  standard_status: Active
-  standard_modified: Approved
+  standard_status: Superseded
   pubstatus: Active
   holdstatus: Publish

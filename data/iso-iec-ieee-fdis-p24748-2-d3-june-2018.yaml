@@ -1,32 +1,33 @@
 ---
-id: ISOIECIEEEFDISP26512D2202602
+id: ISOIECIEEEFDISP247482D3June2018
 schema_version: v1.5.6
 type: standard
 title:
-- content: IEC/IEEE Approved Draft International Standard - Systems and software engineering
-    - Requirements for acquirers and suppliers of information for users
+- content: 'ISO/IEC/IEEE Draft International Standard - Systems and Software Engineering--
+    Life Cycle Management-- Part 2: Guidelines for the Application of ISO/IEC/IEEE
+    15288 (System Life Cycle Processes)'
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/11387053
+  content: https://ieeexplore.ieee.org/document/8419128
 docidentifier:
-- content: ISO/IEC/IEEE FDIS P26512/D-2-2026-02
+- content: ISO/IEC/IEEE FDIS P24748.2/D3, June 2018
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE FDIS P26512™/D-2-2026-02
+- content: ISO/IEC/IEEE FDIS P24748.2™/D3, June 2018
   type: IEEE
   scope: trademark
   primary: true
-- content: 979-8-8557-3120-0
+- content: 978-1-5044-5081-2
   type: ISBN
-docnumber: ISO/IEC/IEEE FDIS P26512/D-2-2026-02
+docnumber: ISO/IEC/IEEE FDIS P24748.2/D3, June 2018
 date:
 - type: created
-  at: '2026-04-03'
+  at: '2018-07-23'
 - type: published
-  at: '2026-02-09'
+  at: '2018-07-24'
 - type: issued
-  at: '2026-03-26'
+  at: '2018-12-05'
 contributor:
 - role:
   - type: publisher
@@ -70,27 +71,25 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'This document was developed to assist users of ISO/IEC/IEEE 15288 or ISO/IEC/IEEE
-    12207 to acquire or supply information for users as part of the system or life
-    cycle processes. It defines the documentation process from the acquirer''s standpoint
-    and the supplier''s standpoint. This document covers the requirements for information
-    items used in the acquisition of user documentation products: the acquisition
-    plan, information product specification, statement of work, request for proposals,
-    and the proposal. It provides an overview of the information management processes
-    which may require acquisition and supply of system or software user documentation
-    products and services. It addresses the preparation of requirements for user documentation.
-    These requirements are central to the user documentation specification and statement
-    of work. It includes requirements for primary document outputs of the acquisition
-    and supply process: the request for proposal and the proposal for user documentation
-    products and services. This document is independent of the software tools that
-    may be used to produce documentation, and applies to both printed documentation
-    and on-screen documentation. Its guidance is applicable to user documentation
-    for systems including hardware as well as software.'
+  content: This document specifies requirements and procedures for managing information
+    for users throughout the software-, services-, and systems-development life cycle.
+    It applies to people or organizations producing suites of information, to those
+    undertaking a single information-development project, and to information produced
+    internally, as well as to information contracted to outside service organizations.
+    It provides details of the information-development and project-management processes
+    and also presents aspects of strategic planning and translation management that
+    managers apply. It covers management activities related to starting a project,
+    building a team, and managing information through the translation and localization
+    process. It addresses productivity and quality measurements needed for management
+    control. This document is independent of the software tools that may be used to
+    produce or manage information for users and applies to both printed, embedded,
+    and mobile information. Much of its guidance is applicable to information for
+    users of systems of hardware as well as software, systems, and services.
 status:
   stage:
     content: draft
 copyright:
-- from: '2026'
+- from: '2018'
   owner:
   - organization:
       uri:
@@ -106,6 +105,11 @@ copyright:
       name:
       - language: en
         script: Latn
+        content: ISO
+  - organization:
+      name:
+      - language: en
+        script: Latn
         content: IEC
 relation:
 - type: updates
@@ -115,9 +119,9 @@ relation:
     content: revises
   bibitem:
     formattedref:
-      content: ISO/IEC/IEEE 26512:2017 (E)
+      content: IEEE Std 24748.2-2012
     docidentifier:
-    - content: ISO/IEC/IEEE 26512:2017 (E)
+    - content: IEEE Std 24748.2-2012
       type: IEEE
       primary: true
 keyword:
@@ -128,27 +132,27 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: ISO Standards
+- vocab:
+  - language: en
+    script: Latn
     content: IEC Standards
 - vocab:
   - language: en
     script: Latn
-    content: Data acquisition
+    content: Software engineering
 - vocab:
   - language: en
     script: Latn
-    content: Information management
+    content: Systems engineering and theory
 - vocab:
   - language: en
     script: Latn
-    content: User centered design
+    content: '26511'
 - vocab:
   - language: en
     script: Latn
-    content: Documentation
-- vocab:
-  - language: en
-    script: Latn
-    content: acquisition
+    content: development
 - vocab:
   - language: en
     script: Latn
@@ -156,19 +160,31 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: proposal
+    content: life cycle
 - vocab:
   - language: en
     script: Latn
-    content: software user documentation
+    content: productivity
 - vocab:
   - language: en
     script: Latn
-    content: statement of work
+    content: quality
 - vocab:
   - language: en
     script: Latn
-    content: supply
+    content: quality measurement
+- vocab:
+  - language: en
+    script: Latn
+    content: services
+- vocab:
+  - language: en
+    script: Latn
+    content: software
+- vocab:
+  - language: en
+    script: Latn
+    content: systems
 ext:
   schema_version: v1.1.3
   doctype:

@@ -1,32 +1,32 @@
 ---
-id: ISOIECIEEEFDISP152882007
+id: ISOIECIEEEFDISP15289D32017
 schema_version: v1.5.6
 type: standard
 title:
-- content: Draft International Standard for Systems Engineering -- System Life Cycle
-    Processes
+- content: ISO/IEC/IEEE Draft International Standard - Systems and software engineering
+    -- Content of life-cycle information items (documentation)
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/7862995
+  content: https://ieeexplore.ieee.org/document/7814181
 docidentifier:
-- content: ISO/IEC/IEEE FDIS P15288:2007
+- content: ISO/IEC/IEEE FDIS P15289/D3, 2017
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE FDIS P15288™:2007
+- content: ISO/IEC/IEEE FDIS P15289™/D3, 2017
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-1-5044-3862-9
+- content: 978-1-5044-3703-5
   type: ISBN
-docnumber: ISO/IEC/IEEE FDIS P15288:2007
+docnumber: ISO/IEC/IEEE FDIS P15289/D3, 2017
 date:
 - type: created
-  at: '2007-01-01'
+  at: '2017-01-01'
 - type: published
-  at: '2017-02-23'
+  at: '2017-01-11'
 - type: issued
-  at: '2007'
+  at: '2017'
 contributor:
 - role:
   - type: publisher
@@ -67,21 +67,11 @@ language:
 - en
 script:
 - Latn
-abstract:
-- language: en
-  script: Latn
-  content: This International Standard establishes a common framework for describing
-    the life cycle of systems created by humans. It defines a set of processes and
-    associated terminology. These processes can be applied at any level in the hierarchy
-    of a system?s structure. Selected sets of these processes can be applied throughout
-    the life cycle for managing and performing the stages of a system's life cycle.
-    This is accomplished through the involvement of all interested parties with the
-    ultimate goal of achieving customer satisfaction.
 status:
   stage:
     content: draft
 copyright:
-- from: '2007'
+- from: '2017'
   owner:
   - organization:
       uri:
@@ -94,26 +84,33 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
+relation:
+- type: updates
+  description:
+    language: en
+    script: Latn
+    content: revises
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 15289:2015 (E)
+    docidentifier:
+    - content: ISO/IEC/IEEE 15289:2015 (E)
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
     script: Latn
     content: IEEE Standards
-- vocab:
-  - language: en
-    script: Latn
-    content: Product life cycle management
 - vocab:
   - language: en
     script: Latn
@@ -125,21 +122,19 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: Terminology
+    content: Software maintenance
 - vocab:
   - language: en
     script: Latn
-    content: Performance evaluation
+    content: Product life cycle management
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
   ics:
-  - code: 03.100.40
-    text: Research and development
-  - code: 35.240.50
-    text: IT applications in industry
+  - code: '35.080'
+    text: Software
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

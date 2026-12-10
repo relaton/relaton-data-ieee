@@ -1,32 +1,31 @@
 ---
-id: ISOIECIEEEFDISP152892017
+id: IECIEEECDVP631982775D61March2022
 schema_version: v1.5.6
 type: standard
 title:
-- content: ISO/IEC/IEEE Draft International Standard - Systems and software engineering
-    -- Content of life-cycle information items (documentation)
+- content: IEC/IEEE Draft Technical Guide for Smart Hydroelectric Power Plant
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/7814181
+  content: https://ieeexplore.ieee.org/document/9751209
 docidentifier:
-- content: ISO/IEC/IEEE FDIS P15289:2017
+- content: IEC/IEEE CDV P63198.2775/D6.1, March 2022
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE FDIS P15289™:2017
+- content: IEC/IEEE CDV P63198.2775™/D6.1, March 2022
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-1-5044-3703-5
+- content: 978-1-5044-8602-6
   type: ISBN
-docnumber: ISO/IEC/IEEE FDIS P15289:2017
+docnumber: IEC/IEEE CDV P63198.2775/D6.1, March 2022
 date:
 - type: created
-  at: '2017-01-01'
+  at: '2022-04-06'
 - type: published
-  at: '2017-01-11'
+  at: '2022-04-07'
 - type: issued
-  at: '2017'
+  at: '2023-02-15'
 contributor:
 - role:
   - type: publisher
@@ -58,7 +57,7 @@ contributor:
     - name:
       - language: en
         script: Latn
-        content: Software & Systems Engineering Standards Committee of the IEEE Computer
+        content: Energy Development & Power Generation of the IEEE Power and Energy
           Society
       type: committee
     abbreviation:
@@ -71,7 +70,7 @@ status:
   stage:
     content: draft
 copyright:
-- from: '2017'
+- from: '2022'
   owner:
   - organization:
       uri:
@@ -84,28 +83,11 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      name:
-      - language: en
-        script: Latn
-        content: ISO
-  - organization:
+      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
-relation:
-- type: updates
-  description:
-    language: en
-    script: Latn
-    content: revises
-  bibitem:
-    formattedref:
-      content: ISO/IEC/IEEE 15289:2015 (E)
-    docidentifier:
-    - content: ISO/IEC/IEEE 15289:2015 (E)
-      type: IEEE
-      primary: true
 keyword:
 - vocab:
   - language: en
@@ -114,27 +96,53 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: ISO Standards
-- vocab:
-  - language: en
-    script: Latn
     content: IEC Standards
 - vocab:
   - language: en
     script: Latn
-    content: Software maintenance
+    content: Hydroelectric power generation
 - vocab:
   - language: en
     script: Latn
-    content: Product life cycle management
+    content: Smart grids
+- vocab:
+  - language: en
+    script: Latn
+    content: communication networks
+- vocab:
+  - language: en
+    script: Latn
+    content: digitized
+- vocab:
+  - language: en
+    script: Latn
+    content: hydroelectric
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 63198-2775
+- vocab:
+  - language: en
+    script: Latn
+    content: power
+- vocab:
+  - language: en
+    script: Latn
+    content: power plant
+- vocab:
+  - language: en
+    script: Latn
+    content: sensors
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
   ics:
-  - code: '35.080'
-    text: Software
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  - code: 35.240.50
+    text: IT applications in industry
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active

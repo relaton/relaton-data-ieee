@@ -84,9 +84,6 @@ abstract:
     which will typically be characterized as one or more systems of systems. This
     document concerns those systems that are man-made and are configured with one
     or more of the following: hardware, software, humans, procedures and facilities.'
-status:
-  stage:
-    content: approved
 copyright:
 - from: '2019'
   owner:
@@ -101,17 +98,24 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
+relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 21839:2026 (en)
+    docidentifier:
+    - content: ISO/IEC/IEEE 21839:2026 (en)
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
@@ -149,7 +153,6 @@ ext:
   ics:
   - code: '35.080'
     text: Software
-  standard_status: Active
-  standard_modified: Approved
+  standard_status: Superseded
   pubstatus: Active
   holdstatus: Publish

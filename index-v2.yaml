@@ -7798,24 +7798,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D13
     stage: DIS
-  :file: data/iso-ieee-dis-p11073-10418-january-2011.yaml
-- :id:
-    _type: pubid:ieee:joint-development
-    number: '11073'
-    year: '2010'
-    month: July
-    prefix: P
-    parts:
-    - '10418'
-    separator: "."
-    publishers:
-    - ISO
-    - IEEE
-    lead_party: ISO
-    iso_stage: DIS
-    stage: DIS
-  :file: data/iso-ieee-dis-p11073-10418-july-2010.yaml
+  :file: data/iso-ieee-dis-p11073-10418-d13-january-2011.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '11073'
@@ -7830,8 +7815,26 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D15
     stage: DIS
-  :file: data/iso-ieee-dis-p11073-10418-june-2011.yaml
+  :file: data/iso-ieee-dis-p11073-10418-d15-june-2011.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '11073'
+    year: '2010'
+    month: July
+    prefix: P
+    parts:
+    - '10418'
+    separator: "."
+    publishers:
+    - ISO
+    - IEEE
+    lead_party: ISO
+    iso_stage: DIS
+    ieee_draft: D8
+    stage: DIS
+  :file: data/iso-ieee-dis-p11073-10418-d8-july-2010.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '11073'
@@ -10724,8 +10727,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p12207-2-july-2020.yaml
+  :file: data/iso-iec-ieee-fdis-p12207-2-d3-july-2020.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '1221'
@@ -13268,6 +13272,16 @@
     separator: "."
     stage: Std
   :file: data/ieee-std-c135-90-2014.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '135'
+    year: '2025'
+    prefix: C
+    parts:
+    - '90'
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-c135-90-2025.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '135'
@@ -18698,19 +18712,6 @@
 - :id:
     _type: pubid:ieee:joint-development
     number: '15288'
-    year: '2007'
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: ISO
-    iso_stage: FDIS
-    stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p15288-2007.yaml
-- :id:
-    _type: pubid:ieee:joint-development
-    number: '15288'
     year: '2015'
     prefix: P
     publishers:
@@ -18721,6 +18722,20 @@
     iso_stage: FDIS
     stage: FDIS
   :file: data/iso-iec-ieee-fdis-p15288-2015.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '15288'
+    year: '2007'
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D3
+    stage: FDIS
+  :file: data/iso-iec-ieee-fdis-p15288-d3-2007.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '15288'
@@ -18902,8 +18917,23 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p15289-2017.yaml
+  :file: data/iso-iec-ieee-fdis-p15289-d3-2017.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '15289'
+    year: '2017'
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D4
+    stage: FDIS
+  :file: data/iso-iec-ieee-fdis-p15289-d4-2017.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '15289'
@@ -36409,6 +36439,17 @@
     _type: pubid:ieee:project-draft-identifier
     number: '1936'
     type: P
+    draft: D4, Nov 2026
+    parts:
+    - '6'
+    separator: "."
+    project_marker: true
+    stage: D4
+  :file: data/ieee-p1936-6-d4-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '1936'
+    type: P
     draft: D2, Sept 2026
     parts:
     - '7'
@@ -40566,7 +40607,7 @@
     iso_stage: CD2
     ieee_draft: D3
     stage: CD
-  :file: data/iso-iec-ieee-p24641-d-3_cd2.yaml
+  :file: data/iso-iec-ieee-cd2-p24641-d3.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '24641'
@@ -40821,8 +40862,9 @@
     - IEC
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
-  :file: data/iso-iec-dis-p24748-1-august-2017.yaml
+  :file: data/iso-iec-dis-p24748-1-d1-august-2017.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '24748'
@@ -41019,8 +41061,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
-  :file: data/iso-iec-ieee-dis-p24748-2-august-2017.yaml
+  :file: data/iso-iec-ieee-dis-p24748-2-d1-august-2017.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -41150,7 +41193,7 @@
     _type: pubid:ieee:joint-development
     number: '24748'
     year: '2018'
-    month: '06'
+    month: June
     prefix: P
     parts:
     - '2'
@@ -41163,7 +41206,7 @@
     iso_stage: FDIS
     ieee_draft: D3
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p24748-2-d-3-2018-06.yaml
+  :file: data/iso-iec-ieee-fdis-p24748-2-d3-june-2018.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '24748'
@@ -42462,6 +42505,21 @@
 - :id:
     _type: pubid:ieee:joint-development
     number: '26512'
+    year: '2016'
+    month: October
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: ISO
+    iso_stage: FDIS
+    ieee_draft: D1
+    stage: FDIS
+  :file: data/iso-iec-ieee-fdis-p26512-d1-october-2016.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '26512'
     year: '2026'
     month: '02'
     prefix: P
@@ -42473,7 +42531,7 @@
     iso_stage: FDIS
     ieee_draft: D2
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p26512-d-2-2026-02.yaml
+  :file: data/iso-iec-ieee-fdis-p26512-d2-2026-02.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '26512'
@@ -42486,22 +42544,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D3
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p26512-january-2017.yaml
-- :id:
-    _type: pubid:ieee:joint-development
-    number: '26512'
-    year: '2016'
-    month: October
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: ISO
-    iso_stage: FDIS
-    stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p26512-october-2016.yaml
+  :file: data/iso-iec-ieee-fdis-p26512-d3-january-2017.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '26512'
@@ -42785,8 +42830,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: CD
+    ieee_draft: D1
     stage: CD
-  :file: data/iso-iec-ieee-cd-p26515-march-2017.yaml
+  :file: data/iso-iec-ieee-cd-p26515-d1-march-2017.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '26515'
@@ -42917,6 +42963,7 @@
     _type: pubid:ieee:joint-development
     number: '26531'
     year: '2013'
+    month: December
     prefix: P
     publishers:
     - ISO
@@ -42926,7 +42973,7 @@
     iso_stage: CD
     ieee_draft: D2.1
     stage: CD
-  :file: data/iso-iec-ieee-cd-p26531-d-2-1-2013.yaml
+  :file: data/iso-iec-ieee-cd-p26531-d2-1-december-2013.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '26531'
@@ -42945,6 +42992,7 @@
     _type: pubid:ieee:joint-development
     number: '26531'
     year: '2014'
+    month: March
     prefix: P
     publishers:
     - ISO
@@ -42954,7 +43002,7 @@
     iso_stage: DIS
     ieee_draft: D2.2
     stage: DIS
-  :file: data/iso-iec-ieee-dis-p26531-d-2-2-2014.yaml
+  :file: data/iso-iec-ieee-dis-p26531-d2-2-march-2014.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '26531'
@@ -48071,19 +48119,6 @@
     _type: pubid:ieee:joint-development
     number: '29148'
     type: P
-    year: '2011'
-    prefix: P
-    publishers:
-    - ISO
-    - IEC
-    - IEEE
-    lead_party: IEEE
-    stage: P
-  :file: data/iso-iec-ieee-p29148-2011.yaml
-- :id:
-    _type: pubid:ieee:joint-development
-    number: '29148'
-    type: P
     prefix: P
     publishers:
     - ISO
@@ -48132,6 +48167,20 @@
     ieee_draft: D=FDIS-201809
     stage: Std
   :file: data/iso-iec-ieee-p29148-d=fdis-201809.yaml
+- :id:
+    _type: pubid:ieee:joint-development
+    number: '29148'
+    edition: '1.0'
+    type: P
+    year: '2011'
+    prefix: P
+    publishers:
+    - ISO
+    - IEC
+    - IEEE
+    lead_party: IEEE
+    stage: P
+  :file: data/iso-iec-ieee-p29148-e-1-2011.yaml
 - :id:
     _type: pubid:ieee:standard
     number: '292'
@@ -58437,6 +58486,16 @@
 - :id:
     _type: pubid:ieee:standard
     number: '37'
+    year: '2025'
+    prefix: C
+    parts:
+    - '10'
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-c37-10-2025.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '37'
     year: '2007'
     prefix: C
     parts:
@@ -66015,8 +66074,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D0
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p4203-2019.yaml
+  :file: data/iso-iec-ieee-fdis-p4203-d0-2019.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '42030'
@@ -66040,8 +66100,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: DIS
+    ieee_draft: D1
     stage: DIS
-  :file: data/iso-iec-ieee-dis-p42030-december-2017.yaml
+  :file: data/iso-iec-ieee-dis-p42030-d1-december-2017.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '42030'
@@ -66054,8 +66115,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: FDIS
+    ieee_draft: D2
     stage: FDIS
-  :file: data/iso-iec-ieee-fdis-p42030-august-2018.yaml
+  :file: data/iso-iec-ieee-fdis-p42030-d2-august-2018.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '42042'
@@ -75876,8 +75938,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: CDV
+    ieee_draft: D1
     stage: CDV
-  :file: data/iec-ieee-cdv-p60980-344-june-2019.yaml
+  :file: data/iec-ieee-cdv-p60980-344-d1-june-2019.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '60980'
@@ -79470,8 +79533,9 @@
     - IEEE
     lead_party: ISO
     iso_stage: CDV
+    ieee_draft: D4
     stage: CDV
-  :file: data/iec-ieee-cdv-p62704-2-july-2016.yaml
+  :file: data/iec-ieee-cdv-p62704-2-d4-july-2016.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '62704'
@@ -81171,7 +81235,7 @@
     iso_stage: CDV
     ieee_draft: D2
     stage: CDV
-  :file: data/iec-ieee-cdv-p63184-d-2-2023-06.yaml
+  :file: data/iec-ieee-cdv-p63184-d2-2023-06.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '63184'
@@ -81462,20 +81526,6 @@
     - "-"
   :file: data/iec-ieee-63198-2775.yaml
 - :id:
-    _type: pubid:ieee:project-draft-identifier
-    number: '63198'
-    publisher: IEC
-    type: P
-    copublisher:
-    - IEEE
-    draft: CD5.0, Jan 2021
-    parts:
-    - '2775'
-    separator: "-"
-    project_marker: true
-    stage: P
-  :file: data/iec-ieee-p63198-2775-cd5-0-jan-2021.yaml
-- :id:
     _type: pubid:ieee:joint-development
     number: '63198'
     year: '2022'
@@ -81491,7 +81541,21 @@
     iso_stage: CDV
     ieee_draft: D6.1
     stage: CDV
-  :file: data/iec-ieee-p63198-2775-d-6-1_cdv_march-2022.yaml
+  :file: data/iec-ieee-cdv-p63198-2775-d6-1-march-2022.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '63198'
+    publisher: IEC
+    type: P
+    copublisher:
+    - IEEE
+    draft: CD5.0, Jan 2021
+    parts:
+    - '2775'
+    separator: "-"
+    project_marker: true
+    stage: P
+  :file: data/iec-ieee-p63198-2775-cd5-0-jan-2021.yaml
 - :id:
     _type: pubid:ieee:joint-development
     number: '63198'
@@ -84322,6 +84386,17 @@
     project_marker: true
     stage: P
   :file: data/ieee-p8000-1-d2-2-nov-2026.yaml
+- :id:
+    _type: pubid:ieee:project-draft-identifier
+    number: '8000'
+    type: P
+    draft: D2.3, Dec 2026
+    parts:
+    - '1'
+    separator: "."
+    project_marker: true
+    stage: P
+  :file: data/ieee-p8000-1-d2-3-dec-2026.yaml
 - :id:
     _type: pubid:ieee:iec-ieee-copublished
     number: '80005'

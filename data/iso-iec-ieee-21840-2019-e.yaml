@@ -76,9 +76,6 @@ abstract:
   content: This document provides guidance on the application of processes in ISO/IEC/IEEE
     15288 to systems of systems (SoS). The scope of this document is the same as ISO/IEC/IEEE
     15288, which addresses more than systems engineering activities.
-status:
-  stage:
-    content: approved
 copyright:
 - from: '2019'
   owner:
@@ -93,17 +90,24 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
+relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 21840:2026 (en)
+    docidentifier:
+    - content: ISO/IEC/IEEE 21840:2026 (en)
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
@@ -133,7 +137,6 @@ ext:
   ics:
   - code: '35.080'
     text: Software
-  standard_status: Active
-  standard_modified: Approved
+  standard_status: Superseded
   pubstatus: Active
   holdstatus: Publish
