@@ -74,13 +74,13 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard provides an architectural blueprint for the development of
-    the Power Distribution IoT (PDIoT) engaging various domains and stakeholders.
-    This standard also leverages an architectural framework for the IoT defined in
-    the draft of IEEE P2413 standard. This standard defines a Reference Architecture
-    for Power Distribution that includes the cloud layer, pipe layer, edge layer and
-    device layer. It also includes the descriptions of various IoT use cases and applications
-    in Power Distribution.
+  content: An architectural blueprint for the development of the power distribution
+    Internet of Things (PDIoT) engaging various domains and stakeholders is provided
+    by this standard. An architectural framework for the Internet of Things (IoT)
+    defined in IEEE Std 2413™ is also leveraged by this standard. A reference architecture
+    for power distribution that includes the cloud layer, pipe layer, edge layer,
+    and device layer is also defined by this standard. Descriptions of various IoT
+    use cases and applications in power distribution are also included.
 status:
   stage:
     content: draft
@@ -117,21 +117,33 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: Power Distribution
-- vocab:
-  - language: en
-    script: Latn
-    content: Reference Architecture
-- vocab:
-  - language: en
-    script: Latn
     content: HPLC
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 2413.2™
+- vocab:
+  - language: en
+    script: Latn
+    content: IoT
+- vocab:
+  - language: en
+    script: Latn
+    content: PDIoT
+- vocab:
+  - language: en
+    script: Latn
+    content: power distribution
+- vocab:
+  - language: en
+    script: Latn
+    content: reference architecture
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold
