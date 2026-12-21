@@ -74,15 +74,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The standard describes the establishment and implementation of a decentralized
-    identity framework that utilizes distributed ledger technology (DLT) as its underlying
-    trust anchor. Its goal is to promote open interoperability across various systems,
-    providing reliable entity identification and universal access management. The
-    framework, combined with blockchain technology and network protocols, enables
-    trustless, open operations previously limited to closed systems, and multi-system
-    interoperability rooted in autonomous identity. Together, these elements create
-    a trustless environment that enables entities to independently verify identities
-    and credentials without the need for centralized oversight. The goal of the framework
+  content: The establishment and implementation of a decentralized identity framework
+    that utilizes distributed ledger technology (DLT ) as its underlying trust anchor
+    is described. The goal is to promote open interoperability across various systems,
+    providing reliable entity identification and universal access management. Trustless,
+    open operations previously limited to closed systems, and multisystem interoperability
+    rooted in autonomous identity are enabled by the framework combined with blockchain
+    technology and network protocols. Together, these elements create a trustless
+    environment in which identities and credentials can be independently verified
+    by entities without the need for centralized oversight. The goal of the framework
     is to unify identity transaction interfaces, thereby facilitating smooth interactions
     with external components and third-party services.
 status:
@@ -133,21 +133,21 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE 3812.3™
-- vocab:
-  - language: en
-    script: Latn
     content: identity
 - vocab:
   - language: en
     script: Latn
     content: identity framework
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3812.3™
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

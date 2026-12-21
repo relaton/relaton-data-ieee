@@ -75,14 +75,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard specifies test procedures for compliance and interoperability
-    testing of devices implementing the IEEE 1901.3 standard "Standard for Medium
-    Frequency (less than 12 MHz) Power Line Communications (PLC) with a Hybrid PLC/Radio
-    Frequency Physical Layer (PHY)". This standard also describes application scenarios
-    and use cases for IEEE 1901.3 based implementations and associated channel models
-    and performance expectations. This standard provides a collection of examples
-    of real-life implementations allowing enhancement of test procedures with the
-    input from the field.
+  content: Specified in this standard are test procedures for compliance and interoperability
+    testing of devices implementing the IEEE Std 1901.3 “Standard for Medium Frequency
+    (less than 12 MHz) Power Line Communications (PLC) with a Hybrid PLC/Radio Frequency
+    Physical Layer (PHY).” This standard’s contents also describe application scenarios
+    and use cases for IEEE Std 1901.3-based implementations, along with associated
+    channel models and performance expectations. This standard provides a collection
+    of real-life examples, allowing test procedures to be enhanced with input from
+    the field.
 status:
   stage:
     content: draft
@@ -135,7 +135,19 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE 1901.3(TM)
+    content: certification
+- vocab:
+  - language: en
+    script: Latn
+    content: compliance and interoperability testing
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 1901.3
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 1901.3.1
 - vocab:
   - language: en
     script: Latn
@@ -152,20 +164,12 @@ keyword:
   - language: en
     script: Latn
     content: test standard
-- vocab:
-  - language: en
-    script: Latn
-    content: compliance and interoperability testing
-- vocab:
-  - language: en
-    script: Latn
-    content: certification
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

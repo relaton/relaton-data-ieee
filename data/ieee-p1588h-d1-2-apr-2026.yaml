@@ -75,8 +75,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'This draft standard is an amendment of IEEE Std 1588™-2019. This amendment:
-    identifies an option to configure a PTP Port to disable Announce messages'
+  content: This document is an amendment to IEEE Std 1588™-2019. An option to configure
+    a PTP Port to disable Announce messages is identified in this amendment.
 status:
   stage:
     content: draft
@@ -138,15 +138,19 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: announcer
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 1588h™
+- vocab:
+  - language: en
+    script: Latn
     content: PTP
 - vocab:
   - language: en
     script: Latn
-    content: Announcer
-- vocab:
-  - language: en
-    script: Latn
-    content: PTP Port
+    content: PTP port
 ext:
   schema_version: v1.1.3
   doctype:
@@ -155,7 +159,7 @@ ext:
   ics:
   - code: 39.040.99
     text: Other time-measuring instruments
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

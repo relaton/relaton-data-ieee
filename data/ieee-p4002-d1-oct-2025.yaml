@@ -25,7 +25,7 @@ date:
 - type: published
   at: '2025-10-27'
 - type: issued
-  at: '2025'
+  at: '2026-09-25'
 contributor:
 - role:
   - type: publisher
@@ -73,9 +73,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Key discussion points covered in the draft are stated here in a few complete
-    sentences, using passive rather than active voice. The more specific the better
-    since the abstract often populates search engines and catalog databases.
+  content: The definition of metadata fields for describing complex images formed
+    via synthetic aperture radar (SAR) is provided. The metadata content structure,
+    as well as the text representation, are specified. The means for describing the
+    instrument, the acquisition, operating mode(s), and parameters, as well as the
+    processing algorithms that have been applied to the data and any parameters related
+    to those processing algorithms, are provided.
 status:
   stage:
     content: draft
@@ -108,12 +111,25 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: sar
+    content: IEEE 4002
+- vocab:
+  - language: en
+    script: Latn
+    content: SAR
+- vocab:
+  - language: en
+    script: Latn
+    content: synthetic aperture radar
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.99
+    text: IT applications in other fields
   standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
