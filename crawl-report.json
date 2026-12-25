@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 12836
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T20:06:19+00:00",
+  "finished_at": "2026-12-25T20:38:02+00:00",
+  "duration_seconds": 1902.912,
+  "version": 1,
+  "dataset": "ieee",
+  "repository": "relaton/relaton-data-ieee",
+  "run_id": "51840776469",
+  "source_revision": "dbdfb1699b3457d3bd1e2cf6f8b82bfe5d17d7eb",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": [
+      "TOKEN"
+    ]
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
