@@ -72,6 +72,15 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: Moving Picture, Audio and Data Coding by Artificial Intelligence (MPAI)
+    Technical Specification--Connected Autonomous Vehicle (MPAI-CAV)--Technologies
+    (CAV-TEC) Version 1.0 is adopted by this standard. The functions, input/output
+    data, and component topology of Connected Autonomous Vehicle (CAV) subsystems
+    are specified, along with the functions and input/output data of their components.
+    AI workflows, AI modules, and the data types connecting them are also specified.
 status:
   stage:
     content: draft
@@ -113,12 +122,52 @@ keyword:
   - language: en
     script: Latn
     content: Technical requirements
+- vocab:
+  - language: en
+    script: Latn
+    content: adoption
+- vocab:
+  - language: en
+    script: Latn
+    content: AI module
+- vocab:
+  - language: en
+    script: Latn
+    content: AI workflow
+- vocab:
+  - language: en
+    script: Latn
+    content: autonomous motion
+- vocab:
+  - language: en
+    script: Latn
+    content: connected autonomous vehicles
+- vocab:
+  - language: en
+    script: Latn
+    content: data types
+- vocab:
+  - language: en
+    script: Latn
+    content: human-CAV interaction
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3311™
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI-CAV
+- vocab:
+  - language: en
+    script: Latn
+    content: Vmotion actuation
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

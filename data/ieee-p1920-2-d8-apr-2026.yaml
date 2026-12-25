@@ -74,11 +74,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The standard for Vehicle-to-Vehicle (V2V) Communications for Unmanned Aircraft
-    Systems (UAS) is developed based on five use cases suggested by the Radio Technical
-    Commission for Aeronautics (RTCA), one of the standards organizations. This standard
-    also includes the message formats and the protocol for V2V communications for
-    UAS.
+  content: The development of this standard for vehicle-to-vehicle (V2V) communications
+    for unmanned aircraft systems (UAS) is based on five use cases. The message formats
+    and the protocol for V2V communications for UAS are also included in this standard.
 status:
   stage:
     content: draft
@@ -119,25 +117,29 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: Unmanned Aircraft Systems
+    content: advanced air mobility
 - vocab:
   - language: en
     script: Latn
-    content: Advanced Air Mobility
+    content: airborne networks
 - vocab:
   - language: en
     script: Latn
-    content: Airborne Networks
+    content: IEEE 1920.2™
 - vocab:
   - language: en
     script: Latn
-    content: Vehicle-to-Vehicle Communications
+    content: unmanned aircraft systems
+- vocab:
+  - language: en
+    script: Latn
+    content: vehicle-to-vehicle communications
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

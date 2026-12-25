@@ -84,6 +84,9 @@ abstract:
     is the use of grounding transformers, grounding of high-voltage neutral of wye-delta
     distribution transformers, and interconnection of primary and secondary neutrals
     of distribution transformers.
+status:
+  stage:
+    content: approved
 copyright:
 - from: '2015'
   owner:
@@ -97,6 +100,27 @@ copyright:
         content: Institute of Electrical and Electronics Engineers
       abbreviation:
         content: IEEE
+relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: IEEE PC62.92.4/D4, Jun, 2026
+    docidentifier:
+    - content: IEEE PC62.92.4/D4, Jun, 2026
+      type: IEEE
+      primary: true
+- type: updates
+  description:
+    language: en
+    script: Latn
+    content: revises
+  bibitem:
+    formattedref:
+      content: IEEE Std C62.92.4-1991
+    docidentifier:
+    - content: IEEE Std C62.92.4-1991
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
@@ -159,6 +183,6 @@ ext:
   - code: 29.120.50
     text: Fuses and other overcurrent protection devices
   standard_status: Inactive
-  standard_modified: Reserved
+  standard_modified: Approved
   pubstatus: Active
   holdstatus: Publish

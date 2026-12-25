@@ -105,17 +105,36 @@ copyright:
       abbreviation:
         content: IEEE
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: ISO
   - organization:
-      uri: []
       name:
       - language: en
         script: Latn
         content: IEC
+relation:
+- type: obsoletedBy
+  bibitem:
+    formattedref:
+      content: ISO/IEC/IEEE 26513:2026 (en)
+    docidentifier:
+    - content: ISO/IEC/IEEE 26513:2026 (en)
+      type: IEEE
+      primary: true
+- type: updates
+  description:
+    language: en
+    script: Latn
+    content: revises
+  bibitem:
+    formattedref:
+      content: IEEE Std 26513-2010
+    docidentifier:
+    - content: IEEE Std 26513-2010
+      type: IEEE
+      primary: true
 keyword:
 - vocab:
   - language: en
@@ -173,7 +192,7 @@ ext:
   ics:
   - code: '35.080'
     text: Software
-  standard_status: Active
+  standard_status: Superseded
   standard_modified: Redline
   pubstatus: Active
   holdstatus: Publish

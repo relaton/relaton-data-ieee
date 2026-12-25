@@ -73,14 +73,14 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This standard defines a set of tools for efficient compression of Gaussian
-    splats and the corresponding definitions of syntax, semantics, parsing and decoding
-    processes, including but not limited to prediction, transform, quantization, and
-    entropy coding, etc. This standard provides efficient coding tool sets for compression,
-    decompression, processing and packaging of Gaussian splat data, which can significantly
-    reduce the disk storage and communication bandwidth. The target applications and
-    services include but are not limited to manufacturing, mapping, e-commerce, e-tourism,
-    digital culture heritage.
+  content: A set of tools for efficient compression of Gaussian splats and the corresponding
+    definitions of syntax, semantics, parsing and decoding processes, including but
+    not limited to prediction, transform, quantization, and entropy coding, etc. are
+    described in this standard. Efficient coding tool sets for compression, decompression,
+    processing and packaging of Gaussian splat data, which can significantly reduce
+    the disk storage and communication bandwidth are provided in this standard. The
+    target applications and services include but are not limited to manufacturing,
+    mapping, e-commerce, e-tourism, digital culture heritage.
 status:
   stage:
     content: draft
@@ -169,6 +169,10 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: IEEE 3366.3™
+- vocab:
+  - language: en
+    script: Latn
     content: Morton
 - vocab:
   - language: en
@@ -227,7 +231,7 @@ ext:
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

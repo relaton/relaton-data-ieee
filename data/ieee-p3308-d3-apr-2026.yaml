@@ -72,6 +72,15 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: Moving Picture, Audio and Data Coding by Artificial Intelligence (MPAI)
+    Technical Specification--Object and Scene Description (MPAI-OSD) v1.2 is adopted
+    by this standard. Data formats are specified to enable the description and localization
+    of unimodal and multimodal objects and scenes in a virtual space for uniform use
+    across MPAI Technical Specifications. A Television Media Analysis Workflow is
+    also specified, along with a reference implementation.
 status:
   stage:
     content: draft
@@ -113,12 +122,44 @@ keyword:
   - language: en
     script: Latn
     content: Technical requirements
+- vocab:
+  - language: en
+    script: Latn
+    content: adoption
+- vocab:
+  - language: en
+    script: Latn
+    content: AI module
+- vocab:
+  - language: en
+    script: Latn
+    content: AI workflow
+- vocab:
+  - language: en
+    script: Latn
+    content: avatar
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3308™
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI-OSD
+- vocab:
+  - language: en
+    script: Latn
+    content: object and scene description
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

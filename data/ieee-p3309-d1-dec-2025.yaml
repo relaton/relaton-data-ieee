@@ -72,6 +72,16 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard adopts the Moving Picture, Audio and Data Coding by Artificial
+    Intelligence (MPAI) Technical Specification—Neural Network Traceability (MPAI-NNT)
+    Version 1.0, as an IEEE standard. It specifies methods for evaluating the ability
+    of neural network traceability detectors, decoders, and matchers to identify traceability
+    data in modified neural networks. It also addresses the computational costs associated
+    with inserting, extracting, detecting, decoding, and matching traceability data,
+    as well as the impact of inserting such data on neural network performance.
 status:
   stage:
     content: draft
@@ -113,12 +123,32 @@ keyword:
   - language: en
     script: Latn
     content: Artificial intelligence
+- vocab:
+  - language: en
+    script: Latn
+    content: adoption
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3309™
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI-NNT
+- vocab:
+  - language: en
+    script: Latn
+    content: neural network traceability
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

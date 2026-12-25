@@ -73,20 +73,21 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This draft standard for Zero Trust Security provides a comprehensive framework
-    for implementing Zero Trust Architecture (ZTA), a cybersecurity paradigm that
-    emphasizes the principles of "never trust, always verify," assume breach, and
-    apply least privilege. The standard outlines requirements for transitioning from
-    traditional perimeter-based security models to dynamic, granular security controls
-    that protect organizational assets. The framework is structured around five core
-    domains--Identity, Devices, Networks, Applications &amp; Workloads, and Data--and
-    three cross-cutting domains--Governance, Visibility &amp; Analytics, and Automation
-    &amp; Orchestration. It offers guidance on aligning security policies, implementing
-    continuous monitoring, automating security actions, and safeguarding sensitive
-    data. Designed for developers, architects, and governance stakeholders, this standard
-    aims to mitigate risks, enhance compliance, and adapt to the evolving threat landscape.
-    It emphasizes incremental implementation, organizational change management, and
-    leadership oversight to ensure the successful adoption of Zero Trust principles.
+  content: A comprehensive framework for implementing zero trust architecture (ZTA)--a
+    cybersecurity paradigm that emphasizes the principles of “never trust, always
+    verify,” assume breach, and apply least privilege--is provided by this standard
+    for zero trust security. Requirements for transitioning from traditional perimeter-based
+    security models to dynamic, granular security controls that protect organizational
+    assets is outlined by this standard. The framework is structured around Five core
+    domains--identity, devices, networks, applications and workloads, and data--and
+    three cross-cutting domains--governance, visibility and analytics, and automation
+    and orchestration--are the structure for this framework. Guidance on aligning
+    security policies, implementing continuous monitoring, automating security actions,
+    and safeguarding sensitive data are offered by this standard. Designed for developers,
+    architects, and governance stakeholders, helping mitigate risks, enhance compliance,
+    and adapt to the evolving threat landscape are the aims of this standard. Incremental
+    implementation, organizational change management, and leadership oversight for
+    the successful adoption of zero trust principles are emphasized by this standard.
 status:
   stage:
     content: draft
@@ -127,15 +128,11 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: zero trust (ZT)
+    content: applications and workloads
 - vocab:
   - language: en
     script: Latn
-    content: zero trust architecture (ZTA)
-- vocab:
-  - language: en
-    script: Latn
-    content: domains
+    content: automation and orchestration
 - vocab:
   - language: en
     script: Latn
@@ -143,19 +140,7 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: identity credential access management (ICAM)
-- vocab:
-  - language: en
-    script: Latn
     content: data
-- vocab:
-  - language: en
-    script: Latn
-    content: networks and environments
-- vocab:
-  - language: en
-    script: Latn
-    content: applications and workloads
 - vocab:
   - language: en
     script: Latn
@@ -163,7 +148,7 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: identities
+    content: domains
 - vocab:
   - language: en
     script: Latn
@@ -171,17 +156,45 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: Identity
+- vocab:
+  - language: en
+    script: Latn
+    content: Credential
+- vocab:
+  - language: en
+    script: Latn
+    content: and Access Management (ICAM)
+- vocab:
+  - language: en
+    script: Latn
+    content: identities
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3409™
+- vocab:
+  - language: en
+    script: Latn
+    content: networks and environments
+- vocab:
+  - language: en
+    script: Latn
     content: visibility and analytics
 - vocab:
   - language: en
     script: Latn
-    content: automation and orchestration.
+    content: zero trust (ZT)
+- vocab:
+  - language: en
+    script: Latn
+    content: zero trust architecture (ZTA)
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold

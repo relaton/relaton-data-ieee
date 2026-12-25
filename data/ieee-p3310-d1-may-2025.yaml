@@ -72,6 +72,19 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Moving Picture, Audio and Data Coding by Artificial Intelligence (MPAI)
+    Technical Specification--Human and Machine Communication (MPAI-HMC), Version 2.0,
+    is adopted as an IEEE standard. The Communicating Entities in Context use case
+    is specified using the AI Framework defined in IEEE Std 3301™, along with AI Modules
+    and Data Formats specified in IEEE Std 3300™, IEEE Std 3302™, IEEE Std 3306™,
+    and IEEE Std 3308™. Communication between human and machine entities, including
+    those operating in different contexts, is enabled through multimodal interactions,
+    virtual human representations, and communication items. Methods for interpreting
+    communication semantics, generating context-appropriate responses, and converting
+    data between different communication contexts are also specified.
 status:
   stage:
     content: draft
@@ -113,12 +126,32 @@ keyword:
   - language: en
     script: Latn
     content: Data processing
+- vocab:
+  - language: en
+    script: Latn
+    content: adoption
+- vocab:
+  - language: en
+    script: Latn
+    content: human and machine communication
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 3310™
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI
+- vocab:
+  - language: en
+    script: Latn
+    content: MPAI-HMC
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
-  standard_status: Active
+  standard_status: Inactive
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold
