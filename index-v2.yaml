@@ -16797,6 +16797,22 @@
     stage: D7
   :file: data/ieee-unapproved-p1484-20-1-d7-may-2007.yaml
 - :id:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ieee:standard
+      number: '1484'
+      year: '2002'
+      draft_status: Unapproved
+      draft: D13, Jan 2010
+      prefix: P
+      parts:
+      - '12'
+      - '1'
+      separator: "."
+      stage: Std
+  :file: data/ieee-unapproved-p1484-12-1-2002-d13-jan-2010-cor-1.yaml
+- :id:
     _type: pubid:ieee:standard
     number: '1488'
     year: '2000'
@@ -21677,6 +21693,17 @@
   :file: data/ieee-unapproved-p1597-1-d4-3-jun-2008.yaml
 - :id:
     _type: pubid:ieee:standard
+    number: '1597'
+    draft_status: Unapproved
+    draft: D7.1, Oct 2009
+    prefix: P
+    parts:
+    - '2'
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p1597-2-d7-1-oct-2009.yaml
+- :id:
+    _type: pubid:ieee:standard
     number: '1598'
     draft: D3.0
     prefix: P
@@ -25207,6 +25234,14 @@
     prefix: P
     stage: Std
   :file: data/ieee-unapproved-p1637-d15-nov-2009.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '1637'
+    draft_status: Unapproved
+    draft: D10.2, Apr 2008
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p1637-d10-2-apr-2008.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1641'
@@ -30178,6 +30213,14 @@
     prefix: P
     stage: Std
   :file: data/ieee-unapproved-p1776-d9b-feb-2008.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '1776'
+    draft_status: Unapproved
+    draft: D12, Jun 2008
+    prefix: P
+    stage: Std
+  :file: data/ieee-unapproved-p1776-d12-jun-2008.yaml
 - :id:
     _type: pubid:ieee:adopted-standard
     ieee_identifier:
@@ -102047,6 +102090,86 @@
       - IEEE
       lead_party: ISO
   :file: data/iso-iec-ieee-802-11-amd-5-2012.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D10.0, Jan 2010
+    space_before_draft: true
+    prefix: P
+    parts:
+    - 11p
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11p-d10-0-jan-2010.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D11.0, Mar 2010
+    space_before_draft: true
+    prefix: P
+    parts:
+    - 11p
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11p-d11-0-mar-2010.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D5.0, Nov 2008
+    prefix: P
+    parts:
+    - 11p
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11p-d5-0-nov-2008.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D7.0, May 2009
+    space_before_draft: true
+    prefix: P
+    parts:
+    - 11p
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11p-d7-0-may-2009.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D4.0, Nov 2008
+    prefix: P
+    parts:
+    - 11v
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11v-d4-0-nov-2008.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D7.0, Jul 2009
+    prefix: P
+    parts:
+    - 11v
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-11v-d7-0-jul-2009.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    draft_status: Unapproved
+    draft: D5.0, Feb 2009
+    prefix: P
+    parts:
+    - 1AB
+    separator: "."
+    stage: Std
+  :file: data/ieee-unapproved-p802-1ab-d5-0-feb-2009.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: 802E
