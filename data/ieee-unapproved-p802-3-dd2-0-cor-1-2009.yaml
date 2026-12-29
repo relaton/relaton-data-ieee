@@ -1,5 +1,5 @@
 ---
-id: IEEEUnapprovedP80232008D11200901IEEEP8023bbCor1
+id: IEEEUnapprovedP8023DD20Cor12009
 schema_version: v1.5.6
 type: standard
 title:
@@ -10,23 +10,21 @@ title:
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/4811161
+  content: https://ieeexplore.ieee.org/document/5200238
 docidentifier:
-- content: IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1
+- content: IEEE Unapproved P802.3/DD2.0/Cor. 1-2009
   type: IEEE
   primary: true
-- content: IEEE Unapproved P802.3®-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1
+- content: IEEE Unapproved P802.3®/DD2.0/Cor. 1-2009
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-1-5044-4028-8
-  type: ISBN
-docnumber: IEEE Unapproved P802.3-2008/D1.1-2009-01 (IEEE P802.3bb)/Cor. 1
+docnumber: IEEE Unapproved P802.3/DD2.0/Cor. 1-2009
 date:
 - type: created
   at: '2009'
 - type: published
-  at: '2009-04-03'
+  at: '2009-08-07'
 contributor:
 - role:
   - type: publisher
@@ -50,9 +48,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "(Amendment of IEEE Std 802.3-2008). This amendment to IEEE Std 802.3-2008
-    provides a Corrigendum to the published IEEE Std 802.3-2008 for PAUSE timing as
-    it relates to 10G port types."
+  content: This Corrigendum to IEEE Std 802.3-2008 corrects the PAUSE reaction timing
+    delay for the 10GBASE-T port type.
 status:
   stage:
     content: draft
@@ -73,15 +70,15 @@ keyword:
 - vocab:
   - language: en
     script: Latn
+    content: IEEE Standards
+- vocab:
+  - language: en
+    script: Latn
     content: IEEE 802.3 Standard
 - vocab:
   - language: en
     script: Latn
     content: EPON
-- vocab:
-  - language: en
-    script: Latn
-    content: IEEE Standards
 - vocab:
   - language: en
     script: Latn

@@ -1,32 +1,31 @@
 ---
-id: ISOIECIEEEP42010D42019
+id: IEEEP1268D10Nov2026
 schema_version: v1.5.6
 type: standard
 title:
-- content: IEEE Draft Standard Test Procedure for Thermal Evaluation of Insulation
-    Systems for Dry-Type Power and Distribution Transformers
+- content: IEEE Draft Guide for Safety in the Installation of Mobile Substation Equipment
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/8847690
+  content: https://ieeexplore.ieee.org/document/11855992
 docidentifier:
-- content: ISO/IEC/IEEE P42010/D4, 2019
+- content: IEEE P1268/D10, Nov, 2026
   type: IEEE
   primary: true
-- content: ISO/IEC/IEEE P42010™/D4, 2019
+- content: IEEE P1268™/D10, Nov, 2026
   type: IEEE
   scope: trademark
   primary: true
-- content: 978-1-5044-6168-9
+- content: 979-8-8557-4227-5
   type: ISBN
-docnumber: ISO/IEC/IEEE P42010/D4, 2019
+docnumber: IEEE P1268/D10, Nov, 2026
 date:
 - type: created
-  at: '2019'
+  at: '2026-12-17'
 - type: published
-  at: '2019-09-24'
+  at: '2026-12-21'
 - type: issued
-  at: '2022-09-21'
+  at: '2026'
 contributor:
 - role:
   - type: publisher
@@ -58,12 +57,12 @@ contributor:
     - name:
       - language: en
         script: Latn
-        content: Software & Systems Engineering Standards Committee
+        content: Substations Committee
       type: committee
     - name:
       - language: en
         script: Latn
-        content: IEEE Computer Society
+        content: IEEE Power and Energy Society
       type: society
     abbreviation:
       content: IEEE
@@ -71,11 +70,16 @@ language:
 - en
 script:
 - Latn
+abstract:
+- language: en
+  script: Latn
+  content: Information pertaining to the installation of mobile substation equipment
+    up to 245 kV is provided in this guide.
 status:
   stage:
     content: draft
 copyright:
-- from: '2019'
+- from: '2026'
   owner:
   - organization:
       uri:
@@ -87,16 +91,6 @@ copyright:
         content: Institute of Electrical and Electronics Engineers
       abbreviation:
         content: IEEE
-  - organization:
-      name:
-      - language: en
-        script: Latn
-        content: ISO
-  - organization:
-      name:
-      - language: en
-        script: Latn
-        content: IEC
 relation:
 - type: updates
   description:
@@ -105,9 +99,9 @@ relation:
     content: revises
   bibitem:
     formattedref:
-      content: ISO/IEC/IEEE 42010-2011
+      content: IEEE Std 1268-2016
     docidentifier:
-    - content: ISO/IEC/IEEE 42010-2011
+    - content: IEEE Std 1268-2016
       type: IEEE
       primary: true
 keyword:
@@ -118,24 +112,76 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: Insulation
+    content: Safety
 - vocab:
   - language: en
     script: Latn
-    content: Power distribution
+    content: Substations
 - vocab:
   - language: en
     script: Latn
-    content: Thermal analysis
+    content: Installation
+- vocab:
+  - language: en
+    script: Latn
+    content: Power system reliability
+- vocab:
+  - language: en
+    script: Latn
+    content: Mobile applications
+- vocab:
+  - language: en
+    script: Latn
+    content: arc flash
+- vocab:
+  - language: en
+    script: Latn
+    content: grounding
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 1268™
+- vocab:
+  - language: en
+    script: Latn
+    content: installation
+- vocab:
+  - language: en
+    script: Latn
+    content: lightning stroke protection
+- vocab:
+  - language: en
+    script: Latn
+    content: mobile substation equipment
+- vocab:
+  - language: en
+    script: Latn
+    content: shielding
+- vocab:
+  - language: en
+    script: Latn
+    content: step voltage
+- vocab:
+  - language: en
+    script: Latn
+    content: surge protection
+- vocab:
+  - language: en
+    script: Latn
+    content: touch voltage
+- vocab:
+  - language: en
+    script: Latn
+    content: transferred voltage
 ext:
   schema_version: v1.1.3
   doctype:
     content: standard
   flavor: ieee
   ics:
-  - code: '35.080'
-    text: Software
-  standard_status: Inactive
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  standard_status: Active
   standard_modified: Draft
   pubstatus: Active
   holdstatus: Hold
