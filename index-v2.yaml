@@ -102271,43 +102271,37 @@
     stage: P
   :file: data/ieee-p802-11-d4-0-nov-2026.yaml
 - :id:
-    _type: pubid:ieee:adopted-standard
-    ieee_identifier:
+    _type: pubid:ieee:corrigendum
+    number: '1'
+    base:
       _type: pubid:ieee:standard
       number: '802'
       year: '2008'
       draft_status: Unapproved
       draft: D1.1-2009-01
+      parenthetical_content: IEEE P802.3bb
       prefix: P
       parts:
       - '3'
       separator: "."
       stage: Std
-    adopted_identifiers:
-    - _type: pubid:ieee:project-draft-identifier
-      number: '802'
-      type: P
-      parts:
-      - 3bb
-      separator: "."
-      project_marker: true
-      stage: P
-  :file: data/ieee-unapproved-p802-3-2008-d1-1-2009-01-ieee-p802-3bb.yaml
+  :file: data/ieee-unapproved-p802-3-2008-d1-1-2009-01-ieee-p802-3bb-cor-1.yaml
 - :id:
     _type: pubid:ieee:corrigendum
     number: '1'
-    year: '2009'
     base:
       _type: pubid:ieee:standard
       number: '802'
+      year: '2008'
       draft_status: Unapproved
-      draft: DD2.0
+      draft: D2.0-2009-07
+      parenthetical_content: IEEE P802.3bb
       prefix: P
       parts:
       - '3'
       separator: "."
       stage: Std
-  :file: data/ieee-unapproved-p802-3-dd2-0-cor-1-2009.yaml
+  :file: data/ieee-unapproved-p802-3-2008-d2-0-2009-07-ieee-p802-3bb-cor-1.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: 802E
