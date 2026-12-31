@@ -3210,27 +3210,18 @@
     stage: Std
   :file: data/ieee-std-1076c-2007.yaml
 - :id:
-    _type: pubid:ieee:dual-published
-    first_identifier:
-      _type: pubid:ieee:standard
-      number: '108'
-      year: '1955'
-      stage: Std
-    second_identifier:
-      _type: pubid:ieee:aiee
-      number: '450'
-      type: No.
-      year: '1955'
-      month: April
-      date_separator: ","
-      original_format: long
-  :file: data/ieee-std-108-1955-and-aiee-no-450-april-1955.yaml
-- :id:
     _type: pubid:ieee:standard
     number: '108'
     year: '1955'
     stage: Std
   :file: data/ieee-std-108-1955.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '108'
+    year: '1955'
+    parenthetical_content: AIEE No.450-April 1955
+    stage: Std
+  :file: data/ieee-std-108-1955-aiee-no-450-april-1955.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: '1082'
@@ -37237,12 +37228,6 @@
     prefix: C
     stage: Std
   :file: data/ieee-std-c2-2023.yaml
-- :id:
-    _type: pubid:ieee:nesc-preprint
-    number: '2'
-    year: '2028'
-    prefix: C
-  :file: data/ieee-std-c2-2028-preprint.yaml
 - :id:
     _type: pubid:ieee:aiee
     number: '20'
@@ -75005,6 +74990,17 @@
   :file: data/usas-c57-12-00-1968.yaml
 - :id:
     _type: pubid:ieee:standard
+    number: '57'
+    year: '2018'
+    trademark: true
+    prefix: C
+    parts:
+    - '110'
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-c57-110™-2018.yaml
+- :id:
+    _type: pubid:ieee:standard
     number: '572'
     publisher: ANSI/IEEE
     year: '1985'
@@ -102322,6 +102318,16 @@
       separator: "."
       stage: Std
   :file: data/ieee-unapproved-p802-3-2008-d2-0-2009-07-ieee-p802-3bb-cor-1.yaml
+- :id:
+    _type: pubid:ieee:standard
+    number: '802'
+    year: '2013'
+    trademark: true
+    parts:
+    - 11ac
+    separator: "."
+    stage: Std
+  :file: data/ieee-std-802-11ac®-2013.yaml
 - :id:
     _type: pubid:ieee:project-draft-identifier
     number: 802E

@@ -3,14 +3,14 @@ id: IEEEStd80211ac2013
 schema_version: v1.5.6
 type: standard
 title:
-- content: 'IEEE Standard for Information technology--Telecommunications and information
-    exchange between systems—Local and metropolitan area networks--Specific requirements--Part
+- content: 'IEEE Standard for Information technology-- Telecommunications and information
+    exchange between systemsLocal and metropolitan area networks-- Specific requirements--Part
     11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications--Amendment
     4: Enhancements for Very High Throughput for Operation in Bands below 6 GHz.'
   type: main
 source:
 - type: src
-  content: https://ieeexplore.ieee.org/document/7797535
+  content: https://ieeexplore.ieee.org/document/6687187
 docidentifier:
 - content: IEEE Std 802.11ac-2013
   type: IEEE
@@ -21,14 +21,14 @@ docidentifier:
   primary: true
 - content: 978-0-7381-8860-7
   type: ISBN
-- content: 10.1109/IEEESTD.2013.7797535
+- content: 10.1109/IEEESTD.2013.6687187
   type: DOI
 docnumber: IEEE Std 802.11ac-2013
 date:
 - type: created
   at: '2013-12-18'
 - type: published
-  at: '2016-12-26'
+  at: '2013-12-18'
 - type: issued
   at: '2013-12-11'
 contributor:
@@ -82,11 +82,15 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The purpose of this amendment is to improve the IEEE 802.11&#8482; wireless
-    local area network (WLAN) user experience by providing significantly higher basic
-    service set (BSS) throughput for existing WLAN application areas and to enable
-    new market segments for operation below 6 GHz including distribution of multiple
-    multimedia/data streams.
+  content: The purpose of this amendment is to improve the IEEE 802.11 wireless local
+    area network (WLAN) user experience by providing significantly higher basic service
+    set (BSS) throughput for existing WLAN application areas and to enable new market
+    segments for operation below 6 GHz including distribution of multiple multimedia/data
+    streams. The PDF of this standard is available at no cost compliments of the GETIEEE802
+    program located at http://standards.ieee.org/about/get/802/support.html
+status:
+  stage:
+    content: approved
 copyright:
 - from: '2013'
   owner:
@@ -117,7 +121,19 @@ keyword:
 - vocab:
   - language: en
     script: Latn
-    content: IEEE Standards
+    content: IEEE standards
+- vocab:
+  - language: en
+    script: Latn
+    content: Local area networks
+- vocab:
+  - language: en
+    script: Latn
+    content: Metropolitan area networks
+- vocab:
+  - language: en
+    script: Latn
+    content: IEEE 802.11 standards
 - vocab:
   - language: en
     script: Latn
@@ -134,18 +150,6 @@ keyword:
   - language: en
     script: Latn
     content: Throughput
-- vocab:
-  - language: en
-    script: Latn
-    content: Local area networks
-- vocab:
-  - language: en
-    script: Latn
-    content: Physical layer
-- vocab:
-  - language: en
-    script: Latn
-    content: Media Access Protocol
 - vocab:
   - language: en
     script: Latn
@@ -190,6 +194,7 @@ ext:
     text: Networking
   - code: 35.100.20
     text: Data link layer
-  standard_status: Superseded
+  standard_status: Active
+  standard_modified: Approved
   pubstatus: Active
   holdstatus: Publish
